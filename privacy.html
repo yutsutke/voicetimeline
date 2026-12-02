@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>プライバシーポリシー｜ボイスタイムライン</title>
+<meta name="description" content="ボイスタイムライン（ボイライン）のプライバシーポリシー">
+<style>
+  :root { --bg: #fbfaf7; --surface: #ffffff; --ink: #1d1c1a; --sub: #6b675f; --line: #e4e0d8; --accent: #2f6f62; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #151514; --surface: #1f1e1c; --ink: #ecebe7; --sub: #a29e95; --line: #34322e; --accent: #5fb3a1; }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--ink); }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", system-ui, sans-serif; line-height: 1.8; padding: 24px 16px 64px; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 24px; margin: 8px 0 4px; }
+  h2 { font-size: 18px; margin: 32px 0 8px; padding-top: 16px; border-top: 1px solid var(--line); }
+  p, li { overflow-wrap: anywhere; }
+  .sub { color: var(--sub); font-size: 14px; }
+  a { color: var(--accent); }
+  ul { padding-left: 1.3em; }
+  .box { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="./">ボイスタイムライン</a></p>
+  <h1>プライバシーポリシー</h1>
+  <p class="sub">2026年12月2日 制定</p>
+
+  <div class="box">
+    <p><strong>要点</strong>: ボイスタイムライン（以下「このアプリ」）の運営者は、<strong>サーバーを持たず、利用者の情報を受け取りません</strong>。話した言葉・時刻・場所は、まず利用者の iPhone の中に保存されます。外に出るのは、利用者が自分で選んだ時だけです（自分の Google ドライブへの写し・自分の AI のキーで頼む要約など）。</p>
+  </div>
+
+  <h2>1. 端末の中に保存するもの</h2>
+  <ul>
+    <li>つぶやき: 話した言葉（本文・話したまま）、話した時刻、話した時のタイムゾーン、話した場所（緯度・経度・地名）、ピン止め・ハイライトの印</li>
+    <li>設定: 詳細設定の値、AI 設定（利用者が入れた AI 事業者の API キーを含む）、つないでいるスプレッドシートの情報</li>
+  </ul>
+  <p>これらは利用者の iPhone の中（このアプリの保存領域・キーチェーン）にだけ置かれ、運営者には送られません。このアプリを削除すると、端末の中のデータも消えます。</p>
+
+  <h2>2. マイクと音声認識</h2>
+  <p>話した言葉を文字にするために、マイクと iOS の音声認識（Apple）を使います。このアプリを開くと、すぐに聞き始めます（詳細設定でオフにできます）。音声認識はできる限り端末の中で行います。端末や言語が対応していない場合、音声が Apple のサーバーで処理されることがあります（Apple のプライバシーポリシーに従います）。録音した音声そのものは、このアプリには保存しません。</p>
+
+  <h2>3. 位置情報</h2>
+  <p>つぶやいた場所を残すために、話し始めた時の位置を使います。アプリを使っている間だけ取り、いつも追いかけることはしません。地名（「渋谷区道玄坂」など）を出すために、その座標を Apple の地名サービスに問い合わせます。詳細設定の「話した場所を残す」をオフにすると、位置を取らず、位置の許可も求めません。</p>
+  <p>「🗺 マップで開く」を押した時だけ、そのつぶやきの座標を、Apple のマップまたは Google マップに渡して開きます。</p>
+
+  <h2>4. Google との連携（使う人だけ）</h2>
+  <p>「📗 Google につなぐ」を押すと、利用者の Google アカウントでログインし、利用者の Google ドライブにスプレッドシート「ボイスタイムライン」を作って、確定したつぶやきの写し（本文・話したまま・話した日時・地名・緯度経度・場所が無い理由・識別子）を書き込みます。</p>
+  <ul>
+    <li>求める権限は <code>drive.file</code>（<strong>このアプリが作った・開いたファイルだけ</strong>を扱う権限）だけです。利用者のほかのファイルを読むことはありません。</li>
+    <li>書き込みは iPhone から Google へ直接行います。運営者のサーバーは通りません。</li>
+    <li>ログインを続けるための情報は、iPhone のキーチェーンにだけ保存します。</li>
+    <li>アプリで消したつぶやきは、スプレッドシートからも行ごと消します（消したことを覚えておくために、識別子と消した時刻だけを隠したシートに残します。本文は残しません）。</li>
+    <li>（上級）Google にログインせず、利用者が自分のスプレッドシートに置いた受け口（Google Apps Script）を使う場合は、利用者が入れたその URL へ直接送ります。</li>
+    <li>つなぐのをやめる時は、アプリの「やめる」を押すか、Google アカウントの「サードパーティ製のアプリとサービス」からこのアプリを外してください。スプレッドシートは利用者のドライブにあり、利用者がいつでも削除できます。</li>
+  </ul>
+  <p>ボイスタイムラインが Google API から受け取った情報の使用および他のアプリへの転送は、<a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API サービスのユーザーデータに関するポリシー</a>（限定使用の要件を含む）に準拠します。Google から受け取った情報を、広告に使ったり、人が読んだり、第三者に渡したりすることはありません。</p>
+  <p>Claude などの AI が、利用者が自分でつないだ Google ドライブのコネクタを通してこのスプレッドシートを読むことがあります。これは利用者と、その AI のサービスとの間のことで、運営者は関わりません。</p>
+
+  <h2>5. AI（使う人だけ）</h2>
+  <p>「📝 要約」「🤖 整える」を押した時だけ、その本文を、利用者が選んだ AI 事業者（Anthropic・Google（Gemini）・OpenRouter）へ、<strong>利用者自身の API キー</strong>で直接送ります。運営者のサーバーは通りません。送った本文の扱いは、それぞれの事業者のプライバシーポリシーに従います。</p>
+
+  <h2>6. 運営者が受け取るもの</h2>
+  <p>ありません。このアプリには、広告・利用状況の解析・トラッキングの仕組みは入っていません。運営者がサーバーで利用者の情報を集めたり、第三者に渡したり、売ったりすることはありません。</p>
+  <p>例外として、利用者がサポートのメールを送った時は、そのメールの内容とメールアドレスを、返信のためだけに使います。</p>
+
+  <h2>7. お子さまの利用</h2>
+  <p>このアプリは 13 歳未満のお子さまを主な対象としていません。</p>
+
+  <h2>8. 変更</h2>
+  <p>このポリシーを変える時は、このページで知らせます。大きな変更（情報を外に送る先が増えるなど）の時は、アプリの中でも知らせます。</p>
+
+  <h2>9. お問い合わせ</h2>
+  <p>ボイスタイムライン 運営<br>メール: <a href="mailto:anohiapp@gmail.com">anohiapp@gmail.com</a></p>
+
+  <h2 lang="en">English summary</h2>
+  <div lang="en">
+    <p>Voice Timeline (ボイスタイムライン) has no server of its own and the developer does not receive any user data. Your spoken notes (text, time, time zone, location and place name) are stored on your iPhone. Speech recognition uses Apple's iOS speech recognition (on-device when supported). Place names are looked up with Apple's geocoding service.</p>
+    <p>If you choose "Connect to Google", the app signs in with your Google account and requests only the <code>drive.file</code> scope (files created or opened by this app). It creates a spreadsheet named "ボイスタイムライン" in your own Google Drive and writes copies of your confirmed notes directly from your iPhone to Google. Your sign-in token is kept in the iPhone Keychain. Voice Timeline's use and transfer of information received from Google APIs to any other app will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements. We do not use Google user data for advertising, do not let humans read it, and do not transfer it to third parties.</p>
+    <p>If you use the AI summarize/tidy buttons, the text is sent directly to the AI provider you chose, with your own API key. The app contains no ads, analytics or tracking. Contact: <a href="mailto:anohiapp@gmail.com">anohiapp@gmail.com</a></p>
+  </div>
+</main>
+</body>
+</html>

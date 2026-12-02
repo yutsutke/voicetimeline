@@ -36,12 +36,13 @@
   <h2>1. 端末の中に保存するもの</h2>
   <ul>
     <li>つぶやき: 話した言葉（本文・話したまま）、話した時刻、話した時のタイムゾーン、話した場所（緯度・経度・地名）、ピン止め・ハイライトの印</li>
-    <li>設定: 詳細設定の値、AI 設定（利用者が入れた AI 事業者の API キーを含む）、つないでいるスプレッドシートの情報</li>
+    <li>設定: 詳細設定の値、辞書（利用者が登録した言い回しと置き換え）、AI 設定（利用者が入れた AI 事業者の API キーを含む）、つないでいるスプレッドシートの情報</li>
+    <li>録音中の文字の控え: 録音している間に聞き取った文字を一時的に保存します（画面が消えている間にアプリが終わっても、話した分を失わないため）。つぶやきとして保存し終えたら消します。</li>
   </ul>
   <p>これらは利用者の iPhone の中（このアプリの保存領域・キーチェーン）にだけ置かれ、運営者には送られません。このアプリを削除すると、端末の中のデータも消えます。</p>
 
   <h2>2. マイクと音声認識</h2>
-  <p>話した言葉を文字にするために、マイクと iOS の音声認識（Apple）を使います。このアプリを開くと、すぐに聞き始めます（詳細設定でオフにできます）。音声認識はできる限り端末の中で行います。端末や言語が対応していない場合、音声が Apple のサーバーで処理されることがあります（Apple のプライバシーポリシーに従います）。録音した音声そのものは、このアプリには保存しません。</p>
+  <p>話した言葉を文字にするために、マイクと iOS の音声認識（Apple）を使います。このアプリを開くと、すぐに聞き始めます（詳細設定でオフにできます）。話している途中に画面が消えても（自動ロック・ほかのアプリへ移った時など）、⏹ を押すか、「黙っていたら止める」で決めた時間がたつか、10分たつまで録り続けます（詳細設定の「画面が消えても録り続ける」でオフにできます）。音声認識はできる限り端末の中で行います。端末や言語が対応していない場合、音声が Apple のサーバーで処理されることがあります（Apple のプライバシーポリシーに従います）。録音した音声そのものは、このアプリには保存しません。</p>
 
   <h2>3. 位置情報</h2>
   <p>つぶやいた場所を残すために、話し始めた時の位置を使います。アプリを使っている間だけ取り、いつも追いかけることはしません。地名（「渋谷区道玄坂」など）を出すために、その座標を Apple の地名サービスに問い合わせます。詳細設定の「話した場所を残す」をオフにすると、位置を取らず、位置の許可も求めません。</p>
@@ -61,7 +62,7 @@
   <p>Claude などの AI が、利用者が自分でつないだ Google ドライブのコネクタを通してこのスプレッドシートを読むことがあります。これは利用者と、その AI のサービスとの間のことで、運営者は関わりません。</p>
 
   <h2>5. AI（使う人だけ）</h2>
-  <p>「📝 要約」「🤖 整える」を押した時だけ、その本文を、利用者が選んだ AI 事業者（Anthropic・Google（Gemini）・OpenRouter）へ、<strong>利用者自身の API キー</strong>で直接送ります。運営者のサーバーは通りません。送った本文の扱いは、それぞれの事業者のプライバシーポリシーに従います。</p>
+  <p>「📝 要約」「🤖 整える」を押した時だけ、その本文（と、本文に出てくる辞書の言葉）を、利用者が選んだ AI 事業者（Anthropic・Google（Gemini）・OpenRouter）へ、<strong>利用者自身の API キー</strong>で直接送ります。運営者のサーバーは通りません。送った本文の扱いは、それぞれの事業者のプライバシーポリシーに従います。</p>
 
   <h2>6. 運営者が受け取るもの</h2>
   <p>ありません。このアプリには、広告・利用状況の解析・トラッキングの仕組みは入っていません。運営者がサーバーで利用者の情報を集めたり、第三者に渡したり、売ったりすることはありません。</p>
@@ -78,7 +79,7 @@
 
   <h2 lang="en">English summary</h2>
   <div lang="en">
-    <p>Voice Timeline (ボイスタイムライン) has no server of its own and the developer does not receive any user data. Your spoken notes (text, time, time zone, location and place name) are stored on your iPhone. Speech recognition uses Apple's iOS speech recognition (on-device when supported). Place names are looked up with Apple's geocoding service.</p>
+    <p>Voice Timeline (ボイスタイムライン) has no server of its own and the developer does not receive any user data. Your spoken notes (text, time, time zone, location and place name) are stored on your iPhone. While you are speaking, recording can continue after the screen turns off, until you stop it, the silence timer you chose ends it, or 10 minutes pass (you can turn this off in Settings). Speech recognition uses Apple's iOS speech recognition (on-device when supported). Place names are looked up with Apple's geocoding service.</p>
     <p>If you choose "Connect to Google", the app signs in with your Google account and requests only the <code>drive.file</code> scope (files created or opened by this app). It creates a spreadsheet named "ボイスタイムライン" in your own Google Drive and writes copies of your confirmed notes directly from your iPhone to Google. Your sign-in token is kept in the iPhone Keychain. Voice Timeline's use and transfer of information received from Google APIs to any other app will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements. We do not use Google user data for advertising, do not let humans read it, and do not transfer it to third parties.</p>
     <p>If you use the AI summarize/tidy buttons, the text is sent directly to the AI provider you chose, with your own API key. The app contains no ads, analytics or tracking. Contact: <a href="mailto:anohiapp@gmail.com">anohiapp@gmail.com</a></p>
   </div>

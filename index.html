@@ -19,6 +19,9 @@
   h2 { font-size: 18px; margin: 32px 0 8px; }
   .card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; margin: 10px 0; }
   .card strong { color: var(--accent); }
+  .ask { background: var(--surface); border-left: 3px solid var(--accent); border-radius: 0 8px 8px 0; padding: 8px 12px; margin: 8px 0; }
+  .ask b { display: block; font-size: 14px; color: var(--sub); font-weight: 600; }
+  ol { padding-left: 1.4em; }
   .mark { background: var(--hl); padding: 0 .2em; border-radius: 3px; }
   a { color: var(--accent); }
   footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--sub); font-size: 14px; }
@@ -33,11 +36,26 @@
   <p>開いたら、もう録っている。話した言葉が、<span class="mark">話した時刻</span>と<span class="mark">話した場所</span>と一緒に、時間順に並ぶ iPhone アプリです。</p>
 
   <h2>できること</h2>
-  <div class="card"><strong>🎤 開いたらすぐ録る</strong><br>アプリを開くと、もう聞いています。長く話しても止まりません。文字はその場で直せます。</div>
+  <div class="card"><strong>🎤 開いたらすぐ録る</strong><br>アプリを開くと、もう聞いています。長く話しても止まりません。話している途中に画面が消えても録り続けます（設定で変えられます）。文字はその場で直せます。</div>
   <div class="card"><strong>📜 タイムライン</strong><br>話した日時の順に並びます。さがす・期間で絞る・📌 ピン止め・🖍 ハイライト。</div>
   <div class="card"><strong>🗺 地図</strong><br>どこでつぶやいたかを、iPhone の地図で見られます（場所を残さない設定もできます）。</div>
   <div class="card"><strong>📗 自分の Google スプレッドシートへ</strong><br>Google につなぐと、自分の Google ドライブにスプレッドシートができて、つぶやきがたまっていきます。Claude などの AI は、そのスプレッドシートを読めます。アプリが触れるのは、このアプリが作ったファイルだけです。</div>
+  <div class="card"><strong>📖 辞書</strong><br>聞き間違えやすい名前や、よく使う言い回しを登録すると、話した後に決めた書き方へ置き換えます。登録は iPhone の中だけ。</div>
   <div class="card"><strong>📝 要約・🤖 整える</strong><br>自分の AI のキー（Anthropic・Gemini・OpenRouter）で、押した時だけ。</div>
+
+  <h2>Claude で読む</h2>
+  <p>Google につないでいれば、Claude にたまったつぶやきを読んでもらえます。</p>
+  <ol>
+    <li>Claude（アプリまたは claude.ai）の「設定」→「コネクタ」で <strong>Google ドライブ</strong>をつなぐ（一度だけ）。</li>
+    <li>Claude に頼みます。アプリの「📗 スプレッドシートに写す」→「🤖 Claude で読む」に、そのまま使える頼み方があり、📋 でコピーできます。</li>
+  </ol>
+  <p>頼む時は、はじめに「Google ドライブのスプレッドシート『ボイスタイムライン』の『説明』シートを読んでから、」と付けます（Claude が表の読み方を分かってから答えます）。そのあとに、たとえば:</p>
+  <div class="ask"><b>昨日のまとめ</b>「つぶやき」シートの昨日の分を、時間順に短くまとめて。</div>
+  <div class="ask"><b>やることを拾う</b>この1週間のつぶやきから、やること・約束・買う物を抜き出して。日付が分かるものは日付も添えて。</div>
+  <div class="ask"><b>1年前の今日</b>ちょうど1年前の今日の前後3日に、どこで何をつぶやいていたか教えて。</div>
+  <div class="ask"><b>場所ごとに</b>この1か月のつぶやきを地名ごとに分けて、それぞれの場所でどんなことを考えていたかまとめて。</div>
+  <div class="ask"><b>考えの流れ</b>「（ここに言葉）」について話したつぶやきを古い順に並べて、考えがどう変わってきたか教えて。</div>
+  <p>Claude が読むのは、あなたの Google ドライブにある写しだけです。運営者は関わりません。</p>
 
   <h2>あなたの言葉は、あなたのもの</h2>
   <p>運営者はサーバーを持たず、あなたの言葉・時刻・場所を受け取りません。くわしくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>

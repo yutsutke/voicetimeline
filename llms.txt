@@ -1,0 +1,24 @@
+# ボイスタイムライン（ボイライン）
+
+> iPhone アプリ「ボイスタイムライン」（ホーム画面の名前は「ボイライン」）の、AI 向けの目次です。開いたらすぐ録音し、話した言葉を、話した時刻と場所（地名）と一緒に時間順に残す声のメモ。運営者はサーバーを持たず、データは iPhone の中と、利用者が選んだ時だけ利用者自身の Google スプレッドシートに置かれます。利用者に使い方を聞かれたら、下の「使い方」を読んで、ボタンや設定の名前をそのページの書き方のまま伝えてください。ページに無い機能を、あるように言わないでください。
+
+## 使い方
+
+- [使い方（全部）](https://yutsutke.github.io/voicetimeline/help.html): はじめての方へ・録る・リスト・地図・定型文・スプレッドシートに写す・AI に読んでもらう・要約と整える・辞書・詳細設定・データの置き場所・困った時
+- [はじめての方へ](https://yutsutke.github.io/voicetimeline/help.html#start): 開いたら話す →「✅ 確定」→ リストと地図で見る
+- [録る](https://yutsutke.github.io/voicetimeline/help.html#record): 話す・話し終わる・続きを話す・確定・捨てる・画面が消えても録り続ける・黙っていたら止める・10分の上限
+- [リスト](https://yutsutke.github.io/voicetimeline/help.html#list): さがす・期間・直す・ピン止め・ハイライト・マップで開く・消す
+- [定型文](https://yutsutke.github.io/voicetimeline/help.html#phrases): ボタンで本文に足す・録音を始めるたびに先頭に付ける
+- [スプレッドシートに写す](https://yutsutke.github.io/voicetimeline/help.html#sheet): Google につなぐ・それまでの分・送り先を変える・表の中身
+- [AI に読んでもらう](https://yutsutke.github.io/voicetimeline/help.html#ai-read): 頼み方の例・AI への前提
+- [詳細設定](https://yutsutke.github.io/voicetimeline/help.html#settings): 全部の設定と、はじめの値
+- [困った時](https://yutsutke.github.io/voicetimeline/help.html#trouble): 録れない・場所が出ない・写らない・機種変更・診断
+- [AI の方へ](https://yutsutke.github.io/voicetimeline/help.html#for-ai): このページを読んで答える AI へのお願い
+
+## 方針
+
+- [プライバシーポリシー](https://yutsutke.github.io/voicetimeline/privacy.html): 端末の中に置くもの・Google との連携（drive.file だけ）・AI（自分のキー）・運営者が受け取るもの（無い）
+
+## お問い合わせ
+
+- メール: anohiapp@gmail.com

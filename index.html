@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ボイスタイムライン</title>
-<meta name="description" content="開いたら、もう録っている。話した言葉が、話した時刻と場所と一緒にタイムラインに並ぶ iPhone アプリ。">
+<meta name="description" content="あなたの AI に読ませるための、声のメモ。開いたら、もう録っている。話した言葉が、話した時刻と場所と一緒にタイムラインに並ぶ iPhone アプリ。無料・広告なし。">
 <link rel="alternate" type="text/plain" href="llms.txt" title="AI 向けの目次">
 <style>
   :root { --bg: #fbfaf7; --surface: #ffffff; --ink: #1d1c1a; --sub: #6b675f; --line: #e4e0d8; --accent: #2f6f62; --hl: #fff4bf; }
@@ -25,6 +25,16 @@
   ol { padding-left: 1.4em; }
   .mark { background: var(--hl); padding: 0 .2em; border-radius: 3px; }
   a { color: var(--accent); }
+  .nb { display: inline-block; }
+  .facts { margin: 18px 0 0; padding: 12px 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
+  .facts dt { font-weight: 600; color: var(--accent); }
+  .facts dd { margin: 0 0 8px; }
+  .facts dd:last-child { margin-bottom: 0; }
+  @media (min-width: 480px) {
+    .facts { display: grid; grid-template-columns: auto 1fr; gap: 6px 14px; }
+    .facts dt { white-space: nowrap; }
+    .facts dd { margin: 0; }
+  }
   footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--sub); font-size: 14px; }
   p, li { overflow-wrap: anywhere; }
 </style>
@@ -32,13 +42,18 @@
 <body>
 <main>
   <h1>ボイスタイムライン</h1>
-  <p class="catch">あの時、あの場所で、つぶやいた</p>
+  <p class="catch"><span class="nb">あなたの AI に読ませるための、</span><span class="nb">声のメモ</span></p>
 
-  <p>開いたら、もう録っている。話した言葉が、<span class="mark">話した時刻</span>と<span class="mark">話した場所</span>と一緒に、時間順に並ぶ iPhone アプリです。</p>
+  <p>開いたら、もう録っている。話した言葉が、<span class="mark">話した時刻</span>と<span class="mark">話した場所</span>と一緒に、時間順に並ぶ iPhone アプリです。自分の Google スプレッドシートに写せば、Claude などの AI に「昨日のまとめ」や「1年前の今日」を頼めます。</p>
+
+  <dl class="facts">
+    <dt>こんな人に</dt><dd>考えごとや予定を話して残し、あとで AI と一緒に読み返したい人。AI を使わなくても、声のメモとしてそのまま使えます。</dd>
+    <dt>料金</dt><dd>無料。広告も、アプリ内課金もありません（iPhone 用・日本語）。</dd>
+  </dl>
 
   <h2>できること</h2>
-  <div class="card"><strong>🎤 開いたらすぐ録る</strong><br>アプリを開くと、もう聞いています。長く話しても止まりません。話している途中に画面が消えても録り続けます（設定で変えられます）。文字はその場で直せます。</div>
-  <div class="card"><strong>📜 タイムライン</strong><br>話した日時の順に並びます。さがす・期間で絞る・📌 ピン止め・🖍 ハイライト。</div>
+  <div class="card"><strong>🎤 開いたらすぐ録る</strong><br>アプリを開くと、もう聞いています。話し続けている間は止まらず、話している途中に画面が消えても録り続けます。30秒黙ると止まります（どちらも設定で変えられます）。文字はその場で直せます。</div>
+  <div class="card"><strong>📜 タイムライン</strong><br>あの時、あの場所で、つぶやいた。話した日時の順に並びます。さがす・期間で絞る・📌 ピン止め・🖍 ハイライト。</div>
   <div class="card"><strong>🗺 地図</strong><br>どこでつぶやいたかを、iPhone の地図で見られます（場所を残さない設定もできます）。</div>
   <div class="card"><strong>📗 自分の Google スプレッドシートへ</strong><br>Google につなぐと、自分の Google ドライブにスプレッドシートができて、つぶやきがたまっていきます。Claude などの AI は、そのスプレッドシートを読めます。アプリが触れるのは、このアプリが作ったファイルだけです。</div>
   <div class="card"><strong>📖 辞書</strong><br>聞き間違えやすい名前や、よく使う言い回しを登録すると、話した後に決めた書き方へ置き換えます。登録は iPhone の中だけ。</div>

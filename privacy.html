@@ -27,60 +27,75 @@
 <main>
   <p class="sub"><a href="./">ボイスタイムライン</a></p>
   <h1>プライバシーポリシー</h1>
-  <p class="sub">2026年12月2日 制定</p>
+  <p class="sub">2026年12月2日 制定・2026年12月7日 改定（Android 版・声で直す「修正」・つぶやきに付ける写真・「送る」のことを足しました）</p>
 
   <div class="box">
-    <p><strong>要点</strong>: ボイスタイムライン（以下「このアプリ」）の運営者は、<strong>サーバーを持たず、利用者の情報を受け取りません</strong>。話した言葉・時刻・場所は、まず利用者の iPhone の中に保存されます。外に出るのは、利用者が自分で選んだ時だけです（自分の Google ドライブへの写し・自分の AI のキーで頼む要約など）。</p>
+    <p><strong>要点</strong>: ボイスタイムライン（以下「このアプリ」）の運営者は、<strong>サーバーを持たず、利用者の情報を受け取りません</strong>。話した言葉・時刻・場所・付けた写真は、まず利用者のスマートフォン（iPhone・Android）の中に保存されます。外に出るのは、利用者が自分で選んだ時だけです（自分の Google ドライブへの写しと写真・自分の AI のキーで頼む要約・「送る」で利用者が選んだアプリへ渡す時など）。</p>
   </div>
 
   <h2>1. 端末の中に保存するもの</h2>
   <ul>
     <li>つぶやき: 話した言葉（本文・話したまま）、話した時刻、話した時のタイムゾーン、話した場所（緯度・経度・地名）、ピン止め・ハイライトの印</li>
+    <li>写真: つぶやきに付けた写真（その場で撮ったもの・写真アプリから選んだもの）と、リストに出す小さな絵。写真の大きさ・撮った日時（写真に記録があれば）も一緒に残します。</li>
     <li>設定: 詳細設定の値、辞書（利用者が登録した言い回しと置き換え）、定型文、AI への前提（利用者が書いた、AI に渡す文）、AI 設定（利用者が入れた AI 事業者の API キーを含む）、つないでいるスプレッドシートの情報</li>
     <li>録音中の文字の控え: 録音している間に聞き取った文字を一時的に保存します（画面が消えている間にアプリが終わっても、話した分を失わないため）。つぶやきとして保存し終えたら消します。</li>
   </ul>
-  <p>これらは利用者の iPhone の中（このアプリの保存領域・キーチェーン）にだけ置かれ、運営者には送られません。このアプリを削除すると、端末の中のデータも消えます。</p>
+  <p>これらは利用者のスマートフォンの中（このアプリだけの保存領域。iPhone ではキーチェーンも）にだけ置かれ、運営者には送られません。端末のバックアップ（iPhone の iCloud・パソコン、Android の Google のバックアップ）に含まれることがあります。このアプリを削除すると、端末の中のデータも消えます。</p>
 
   <h2>2. マイクと音声認識</h2>
-  <p>話した言葉を文字にするために、マイクと iOS の音声認識（Apple）を使います。このアプリを開くと、すぐに聞き始めます（詳細設定でオフにできます）。話している途中に画面が消えても（自動ロック・ほかのアプリへ移った時など）、⏹ を押すか、「黙っていたら止める」で決めた時間がたつか、10分たつまで録り続けます（詳細設定の「画面が消えても録り続ける」でオフにできます）。音声認識はできる限り端末の中で行います。端末や言語が対応していない場合、音声が Apple のサーバーで処理されることがあります（Apple のプライバシーポリシーに従います）。録音した音声そのものは、このアプリには保存しません。</p>
+  <p>話した言葉を文字にするために、マイクと端末の音声認識（iPhone は iOS の音声認識＝ Apple、Android は端末で選ばれている音声認識サービス＝多くの端末で Google）を使います。このアプリを開くと、すぐに聞き始めます（詳細設定でオフにできます）。話している途中に画面が消えても（自動ロック・ほかのアプリへ移った時など）、⏹ を押すか、「黙っていたら止める」で決めた時間がたつか、10分たつまで録り続けます（詳細設定の「画面が消えても録り続ける」でオフにできます）。iPhone では、音声認識はできる限り端末の中で行います。端末や言語が対応していない場合、音声が Apple のサーバーで処理されることがあります（Apple のプライバシーポリシーに従います）。Android では、その音声認識サービスによって、音声が端末の中またはサービスのサーバーで処理されます（そのサービスのプライバシーポリシーに従います）。録音した音声そのものは、このアプリには保存しません。</p>
 
   <h2>3. 位置情報</h2>
-  <p>つぶやいた場所を残すために、話し始めた時の位置を使います。アプリを使っている間だけ取り、いつも追いかけることはしません。地名（「渋谷区道玄坂」など）を出すために、その座標を Apple の地名サービスに問い合わせます。詳細設定の「話した場所を残す」をオフにすると、位置を取らず、位置の許可も求めません。</p>
+  <p>つぶやいた場所を残すために、話し始めた時の位置を使います。アプリを使っている間だけ取り、いつも追いかけることはしません。地名（「渋谷区道玄坂」など）を出すために、その座標を、iPhone では Apple の地名サービスに、Android では端末の地名サービス（多くの端末で Google）に問い合わせます。詳細設定の「話した場所を残す」をオフにすると、位置を取らず、位置の許可も求めません。</p>
+  <p>「🗺 地図」でつぶやいた場所を地図に並べる時は、表示している範囲の地図の画像を、iPhone では Apple の地図から、Android では OpenStreetMap から取り寄せます。その時、表示している範囲と、通信に必要な情報（IP アドレスなど）が地図の提供元に伝わります。つぶやきの本文は送りません。</p>
   <p>「🗺 マップで開く」を押した時だけ、そのつぶやきの座標を、Apple のマップまたは Google マップに渡して開きます。</p>
 
-  <h2>4. Google との連携（使う人だけ）</h2>
-  <p>「📗 Google につなぐ」を押すと、利用者の Google アカウントでログインし、利用者の Google ドライブにスプレッドシート「ボイスタイムライン」を作って、確定したつぶやきの写し（本文・話したまま・話した日時・地名・緯度経度・場所が無い理由・識別子）を書き込みます。利用者が「AI への前提」を書いた時は、その文も同じスプレッドシートの「AI への前提」シートに書き込みます。</p>
+  <h2>4. カメラと写真（使う人だけ）</h2>
+  <p>「📷 撮る」「🖼 写真を選ぶ」を押した時だけ、カメラ・写真を使います。撮った写真は、端末の写真アプリには保存しません（「送る」の画面で利用者が「画像を保存」を選んだ時を除きます）。写真アプリから選ぶ時は、利用者が選んだ写真だけを読み、写真アプリの写真を書き換えたり消したりはしません。写真のファイルの中にある撮った場所などの情報（Exif）は、このアプリでは使いません（つぶやきの場所は、話し始めた時の位置です）。ただし、その情報が写真のファイルに入っている時は、利用者のドライブへ送る写真にもそのまま入っていることがあります（「送る」でほかのアプリへ渡す写真からは外します＝次の節）。はじめの設定では、長い辺を 2000px に縮めて保存します（詳細設定の「写真の大きさ」で、元の大きさのままにもできます）。</p>
+
+  <h2>5. 送る（使う人だけ）</h2>
+  <p>「📤 送る」を押した時だけ、そのつぶやきの本文と写真を、端末の共有の機能（iPhone の共有シート・Android の共有の画面）に渡します。どのアプリに渡すか（メッセージ・メール・LINE・X・Instagram・Claude など）は利用者が選び、送信・投稿は利用者がそのアプリで行います。このアプリが自動で送ったり投稿したりすることはありません。</p>
+  <ul>
+    <li>渡すのは本文と写真だけです。話した日時・場所（地名・緯度経度）は付けません。</li>
+    <li>写真は、ファイルの中の撮った時の記録（撮った場所の緯度経度・日時・機種など＝ Exif・XMP・IPTC）を外した写しを渡します。写真の向きの情報だけは残します。HEIC など記録を外せない形の写真は、そのまま渡し、画面でそう知らせます。</li>
+    <li>渡す写しは端末の一時的な場所（キャッシュ）に置き、次に送る時か、アプリを開いた時に消します。端末の中の元の写真と、ドライブの写真は変えません。</li>
+    <li>渡した後の扱いは、利用者が選んだアプリ・サービスのプライバシーポリシーに従います。運営者には何も届きません。</li>
+    <li>共有の画面で利用者が「画像を保存」を選んだ時だけ、その写真を端末の写真アプリに保存します（iPhone では、その時に写真の追加の許可を求めます）。</li>
+  </ul>
+
+  <h2>6. Google との連携（使う人だけ）</h2>
+  <p>「📗 Google につなぐ」を押すと、利用者の Google アカウントでログインし、利用者の Google ドライブにスプレッドシート「ボイスタイムライン」を作って、確定したつぶやきの写し（本文・話したまま・話した日時・地名・緯度経度・場所が無い理由・識別子）を書き込みます。利用者が「AI への前提」を書いた時は、その文も同じスプレッドシートの「AI への前提」シートに書き込みます。つぶやきに写真を付けている時は、その写真を利用者の Google ドライブのフォルダ「ボイスタイムライン 写真」に送り、スプレッドシートにその写真へのリンクを書きます（写真は利用者のドライブの中にあり、共有の設定は変えません＝利用者のほかに見られる人は増えません）。</p>
   <ul>
     <li>求める権限は <code>drive.file</code>（<strong>このアプリが作った・開いたファイルだけ</strong>を扱う権限）だけです。利用者のほかのファイルを読むことはありません。</li>
-    <li>書き込みは iPhone から Google へ直接行います。運営者のサーバーは通りません。</li>
-    <li>ログインを続けるための情報は、iPhone のキーチェーンにだけ保存します。</li>
-    <li>アプリで消したつぶやきは、スプレッドシートからも行ごと消します（消したことを覚えておくために、識別子と消した時刻だけを隠したシートに残します。本文は残しません）。</li>
-    <li>（上級）Google にログインせず、利用者が自分のスプレッドシートに置いた受け口（Google Apps Script）を使う場合は、利用者が入れたその URL へ直接送ります。</li>
+    <li>書き込みはスマートフォン（iPhone・Android）から Google へ直接行います。運営者のサーバーは通りません。</li>
+    <li>ログインを続けるための情報は、iPhone ではキーチェーンにだけ保存します。Android では Google Play 開発者サービスが持ち、このアプリは保存しません（どのアカウントでつないだかだけを、このアプリの中に置きます）。</li>
+    <li>アプリで消したつぶやきは、スプレッドシートからも行ごと消します（消したことを覚えておくために、識別子と消した時刻だけを隠したシートに残します。本文は残しません）。付けていた写真も、ドライブから消します（つぶやきを直して外した写真も同じです）。</li>
+    <li>（上級）Google にログインせず、利用者が自分のスプレッドシートに置いた受け口（Google Apps Script）を使う場合は、利用者が入れたその URL へ直接送ります。この場合、写真は送りません。</li>
     <li>つなぐのをやめる時は、アプリの「やめる」を押すか、Google アカウントの「サードパーティ製のアプリとサービス」からこのアプリを外してください。スプレッドシートは利用者のドライブにあり、利用者がいつでも削除できます。</li>
   </ul>
   <p>ボイスタイムラインが Google API から受け取った情報の使用および他のアプリへの転送は、<a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API サービスのユーザーデータに関するポリシー</a>（限定使用の要件を含む）に準拠します。Google から受け取った情報を、広告に使ったり、人が読んだり、第三者に渡したりすることはありません。</p>
   <p>Claude などの AI が、利用者が自分でつないだ Google ドライブのコネクタを通してこのスプレッドシートを読むことがあります。これは利用者と、その AI のサービスとの間のことで、運営者は関わりません。</p>
 
-  <h2>5. AI（使う人だけ）</h2>
-  <p>「📝 要約」「🤖 整える」を押した時だけ、その本文（と、本文に出てくる辞書の言葉）を、利用者が選んだ AI 事業者（Anthropic・Google（Gemini）・OpenRouter）へ、<strong>利用者自身の API キー</strong>で直接送ります。運営者のサーバーは通りません。送った本文の扱いは、それぞれの事業者のプライバシーポリシーに従います。</p>
+  <h2>7. AI（使う人だけ）</h2>
+  <p>「📝 要約」「🗣 修正」を押した時だけ、その本文（と、本文に出てくる辞書の言葉。🗣 修正は、話した直し方と、そのつぶやきを話した日付も）を、利用者が選んだ AI 事業者（Anthropic・Google（Gemini）・OpenRouter）へ、<strong>利用者自身の API キー</strong>で直接送ります。運営者のサーバーは通りません。送った本文の扱いは、それぞれの事業者のプライバシーポリシーに従います。</p>
 
-  <h2>6. 運営者が受け取るもの</h2>
+  <h2>8. 運営者が受け取るもの</h2>
   <p>ありません。このアプリには、広告・利用状況の解析・トラッキングの仕組みは入っていません。運営者がサーバーで利用者の情報を集めたり、第三者に渡したり、売ったりすることはありません。</p>
   <p>例外として、利用者がサポートのメールを送った時は、そのメールの内容とメールアドレスを、返信のためだけに使います。</p>
 
-  <h2>7. お子さまの利用</h2>
+  <h2>9. お子さまの利用</h2>
   <p>このアプリは 13 歳未満のお子さまを主な対象としていません。</p>
 
-  <h2>8. 変更</h2>
+  <h2>10. 変更</h2>
   <p>このポリシーを変える時は、このページで知らせます。大きな変更（情報を外に送る先が増えるなど）の時は、アプリの中でも知らせます。</p>
 
-  <h2>9. お問い合わせ</h2>
+  <h2>11. お問い合わせ</h2>
   <p>ボイスタイムライン 運営<br>メール: <a href="mailto:anohiapp@gmail.com">anohiapp@gmail.com</a></p>
 
   <h2 lang="en">English summary</h2>
   <div lang="en">
-    <p>Voice Timeline (ボイスタイムライン) has no server of its own and the developer does not receive any user data. Your spoken notes (text, time, time zone, location and place name) are stored on your iPhone. While you are speaking, recording can continue after the screen turns off, until you stop it, the silence timer you chose ends it, or 10 minutes pass (you can turn this off in Settings). Speech recognition uses Apple's iOS speech recognition (on-device when supported). Place names are looked up with Apple's geocoding service.</p>
-    <p>If you choose "Connect to Google", the app signs in with your Google account and requests only the <code>drive.file</code> scope (files created or opened by this app). It creates a spreadsheet named "ボイスタイムライン" in your own Google Drive and writes copies of your confirmed notes directly from your iPhone to Google. Your sign-in token is kept in the iPhone Keychain. Voice Timeline's use and transfer of information received from Google APIs to any other app will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements. We do not use Google user data for advertising, do not let humans read it, and do not transfer it to third parties.</p>
+    <p>Voice Timeline (ボイスタイムライン) has no server of its own and the developer does not receive any user data. Your spoken notes (text, time, time zone, location and place name) are stored on your phone (iPhone or Android) and may be included in your device backups. While you are speaking, recording can continue after the screen turns off, until you stop it, the silence timer you chose ends it, or 10 minutes pass (you can turn this off in Settings). On iPhone, speech recognition uses Apple's iOS speech recognition (on-device when supported); on Android, it uses the speech recognition service selected on the device (Google on most devices), which may process audio on its servers. Place names are looked up with Apple's geocoding service on iPhone and with the device's geocoding service (Google on most devices) on Android. The in-app map loads map images for the area shown from Apple (iPhone) or OpenStreetMap (Android); the text of your notes is not sent. Photos you attach to a note (taken with the camera, or chosen from your photo library — only the ones you pick are read) are stored inside the app, not in your photo library, and are resized to 2000 px on the long side unless you change this in Settings. The Share button hands only a note's text and photos (never its time or location) to your phone's share sheet; you choose the app and send or post it yourself — the app never posts on its own. Shared photos are temporary copies with embedded metadata (such as GPS location in Exif/XMP/IPTC) removed, keeping only the orientation; formats that cannot be cleaned (such as HEIC) are shared as they are, and the app tells you so. The developer receives nothing.</p>
+    <p>If you choose "Connect to Google", the app signs in with your Google account and requests only the <code>drive.file</code> scope (files created or opened by this app). It creates a spreadsheet named "ボイスタイムライン" in your own Google Drive and writes copies of your confirmed notes directly from your phone to Google. Attached photos are uploaded to a folder named "ボイスタイムライン 写真" in your own Drive (sharing settings are not changed), and the spreadsheet links to them; when you delete a note or remove a photo, the photo is deleted from Drive too. On iPhone, your sign-in token is kept in the Keychain; on Android, it is held by Google Play services and the app does not store it. Voice Timeline's use and transfer of information received from Google APIs to any other app will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements. We do not use Google user data for advertising, do not let humans read it, and do not transfer it to third parties.</p>
     <p>If you use the AI summarize/tidy buttons, the text is sent directly to the AI provider you chose, with your own API key. The app contains no ads, analytics or tracking. Contact: <a href="mailto:anohiapp@gmail.com">anohiapp@gmail.com</a></p>
   </div>
 </main>

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>プライバシーポリシー｜ミールタイムライン</title>
+<meta name="description" content="食事の記録アプリ「ミールタイムライン（ミールライン）」のプライバシーポリシー。運営者はサーバーを持たず、利用者の情報を受け取りません。">
+<link rel="alternate" type="text/plain" href="llms.txt" title="AI 向けの目次">
+<style>
+  :root { --bg: #fbfaf7; --surface: #ffffff; --ink: #1d1c1a; --sub: #6b675f; --line: #e4e0d8; --accent: #b5562b; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #151514; --surface: #1f1e1c; --ink: #ecebe7; --sub: #a29e95; --line: #34322e; --accent: #e08a5c; }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--ink); }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", system-ui, sans-serif; line-height: 1.8; padding: 24px 16px 64px; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 24px; margin: 8px 0 4px; }
+  h2 { font-size: 18px; margin: 32px 0 8px; padding-top: 16px; border-top: 1px solid var(--line); }
+  p, li { overflow-wrap: anywhere; }
+  .sub { color: var(--sub); font-size: 14px; }
+  a { color: var(--accent); }
+  ul { padding-left: 1.3em; }
+  .box { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="./">ミールタイムライン</a> ・ <a href="help.html">使い方</a></p>
+  <h1>プライバシーポリシー</h1>
+  <p class="sub">2026年12月8日 制定</p>
+
+  <div class="box">
+    <p><strong>要点</strong>: ミールタイムライン（以下「このアプリ」）の運営者は、サーバーを持たず、利用者の情報を受け取りません。食事の写真・食べた時刻・場所・言葉は、まず利用者のスマートフォン（iPhone・Android）の中に保存されます。外に出るのは、利用者が自分で選んだ時だけです（自分の Google ドライブとスプレッドシートへの写し・自分の AI のキーで頼む読み取りなど）。</p>
+  </div>
+
+  <h2 id="device">1. 端末の中に保存するもの</h2>
+  <ul>
+    <li><strong>食事</strong>: 写真（1件に1枚まで）、食べた日時（撮った時刻・選んだ写真の撮影時刻・利用者が直した時刻）とタイムゾーン、場所（緯度・経度・地名）、区分（朝・昼・夕・間食）、利用者の言葉（話した言葉・書いた言葉）、内容（何を食べたか）、AI の読み、直した記録（直す前・直した後・言った直し方）、見た印。</li>
+    <li><strong>写真</strong>: このアプリが長い辺 2000px の JPEG に描き直したものと、リストに出す小さな絵。描き直す時に、写真のファイルの中にある撮った時の記録（撮った場所の緯度経度・機種など）は入りません。描き直せなかった写真（読めない形など）は元のファイルのまま残し、画面でそう知らせます。その写真には撮った場所などの記録が入っていることがあります（ドライブへは送りません＝4）。</li>
+    <li><strong>設定</strong>: 詳細設定の値、AI 設定（利用者が入れた AI 事業者の API キーを含む）、つないでいるスプレッドシートの情報、絞っている期間。</li>
+  </ul>
+  <p>これらは利用者のスマートフォンの中（このアプリだけの保存領域。iPhone ではキーチェーンも）にだけ置かれ、運営者には送られません。端末のバックアップ（iPhone の iCloud・パソコン、Android の Google のバックアップ）に含まれることがあります。このアプリを削除すると、端末の中のデータも消えます。</p>
+
+  <h2 id="camera">2. カメラと写真</h2>
+  <p>「📷 撮る」「🖼 写真から選ぶ」を押した時だけ、カメラ・写真を使います。撮った写真は、端末の写真アプリには保存しません。写真アプリから選ぶ時は、利用者が選んだ写真だけを読み、写真アプリの写真を書き換えたり消したりはしません。選んだ写真の撮影時刻と撮った場所（写真に記録があれば）を、描き直す前に読んで、食事の時刻と場所にします。</p>
+
+  <h2 id="mic">3. マイクと音声認識</h2>
+  <p>撮った後の一言（詳細設定の「撮ったら一言を聞く」でオフにできます）・写真なしで残す時・「🎤 話して足す／付け足す」・「🗣 声で直す」で、話した言葉を文字にするために、マイクと端末の音声認識（iPhone は iOS の音声認識＝ Apple、Android は端末で選ばれている音声認識サービス＝多くの端末で Google）を使います。黙ると 5 秒で止まります。iPhone では、音声認識はできる限り端末の中で行います。端末や言語が対応していない場合、音声が Apple のサーバーで処理されることがあります（Apple のプライバシーポリシーに従います）。Android では、その音声認識サービスによって、音声が端末の中またはサービスのサーバーで処理されます。録音した音声そのものは、このアプリには保存しません。</p>
+
+  <h2 id="location">4. 位置情報</h2>
+  <p>食べた場所を残すために、撮った時の位置を使います（写真アプリから選んだ写真は、写真に記録された場所を使い、今いる場所では埋めません）。アプリを使っている間だけ取り、いつも追いかけることはしません。地名（「渋谷区道玄坂」など）を出すために、その座標を、iPhone では Apple の地名サービスに、Android では端末の地名サービス（多くの端末で Google）に問い合わせます。詳細設定の「撮った場所を残す」をオフにすると、位置を取らず、写真に記録された場所も使いません。</p>
+  <p>「🗺 地図」で食べた場所を並べる時は、表示している範囲の地図の画像を、iPhone では Apple の地図から、Android では OpenStreetMap から取り寄せます。その時、表示している範囲と、通信に必要な情報（IP アドレスなど）が地図の提供元に伝わります。食事の内容は送りません。「🗺 マップで開く」を押した時だけ、その食事の座標を、Apple のマップまたは Google マップに渡して開きます。</p>
+
+  <h2 id="google">5. Google との連携（使う人だけ）</h2>
+  <p>「📗 Google につなぐ」を押すと、利用者の Google アカウントでログインし、利用者の Google ドライブのスプレッドシートに、食事の写しを書き込みます。</p>
+  <ul>
+    <li>書く先: 姉妹アプリ「ボイスタイムライン」が作ったスプレッドシートがあれば、その中に「食事」「食事の説明」「食事の消した印（隠したシート）」のシートを足して書きます（ボイスタイムラインのシートには触れません）。無ければ、スプレッドシート「ミールタイムライン」を作ります。</li>
+    <li>書くもの: 食べた日時・区分・内容・利用者の言葉・直し待ちの直し方・写真へのリンク・地名・緯度・経度・識別子・撮った時刻・直した時刻・更新した時刻。</li>
+    <li>写真: アプリが描き直した JPEG（撮った場所などの記録の無いもの）だけを、利用者の Google ドライブのフォルダ「ミールタイムライン 写真」に送ります（詳細設定の「写真もドライブへ送る」でオフにできます）。共有の設定は変えません＝利用者のほかに見られる人は増えません。描き直せなかった写真は送りません。</li>
+    <li>読むもの: 同じ「食事」シートの「AI の読み」「AI が書いた日時」の列だけを読み、アプリの中の食事に「AI の読み」として戻します。その列は、利用者が自分の AI（Claude など）に頼んで書いてもらうものです。</li>
+    <li>求める権限は drive.file（このアプリが作った・開いたファイルだけを扱う権限）だけです。利用者のほかのファイルを読むことはありません。</li>
+    <li>書き込みはスマートフォンから Google へ直接行います。運営者のサーバーは通りません。ログインを続けるための情報は、iPhone ではキーチェーンにだけ保存します。Android では Google Play 開発者サービスが持ち、このアプリは保存しません。</li>
+    <li>アプリで消した食事は、スプレッドシートからも行ごと消します（消したことを覚えておくために、識別子と消した時刻だけを隠したシートに残します）。その写真も、ドライブから消します。</li>
+    <li>つなぐのをやめる時は、アプリの「写すのをやめる」を押すか、Google アカウントの「サードパーティ製のアプリとサービス」からこのアプリを外してください。スプレッドシートと写真は利用者のドライブにあり、利用者がいつでも削除できます。</li>
+  </ul>
+  <p>ミールタイムラインが Google API から受け取った情報の使用および他のアプリへの転送は、Google API サービスのユーザーデータに関するポリシー（限定使用の要件を含む）に準拠します。Google から受け取った情報を、広告に使ったり、人が読んだり、第三者に渡したりすることはありません。</p>
+  <p>Claude などの AI が、利用者が自分でつないだ Google ドライブ・スプレッドシートのコネクタを通して、この表と写真を読み、「AI の読み」の列に書くことがあります。これは利用者と、その AI のサービスとの間のことで、運営者は関わりません。</p>
+
+  <h2 id="ai">6. AI のキー（使う人だけ）</h2>
+  <p>利用者が自分の AI 事業者（Anthropic・Google（Gemini）・OpenRouter）の API キーを入れた時だけ、食事の写真（アプリが描き直した JPEG）・利用者の言葉・区分・食べた日時を、利用者自身のキーでその事業者へ直接送り、何を食べたかを読んでもらいます。はじめの設定では撮ってすぐ送ります（詳細設定の「AI のキーで読んでもらう時」で「押した時だけ」にできます）。「🗣 声で直す」を使った時は、今の内容と言った直し方も送ります。<strong>場所（緯度経度・地名）は送りません。</strong>運営者のサーバーは通りません。送ったものの扱いは、それぞれの事業者のプライバシーポリシーに従います。</p>
+
+  <h2 id="none">7. 運営者が受け取るもの</h2>
+  <p>ありません。このアプリには、広告・利用状況の解析・トラッキングの仕組みは入っていません。運営者がサーバーで利用者の情報を集めたり、第三者に渡したり、売ったりすることはありません。例外として、利用者がサポートのメールを送った時は、そのメールの内容とメールアドレスを、返信のためだけに使います。</p>
+
+  <h2 id="health">8. 健康の情報について</h2>
+  <p>このアプリは、食べたものを記録するだけです。カロリー・栄養素を推定したり、健康の助言・診断をしたりはしません（AI にもそうしないよう頼んでいます）。</p>
+
+  <h2 id="children">9. お子さまの利用</h2>
+  <p>このアプリは 13 歳未満のお子さまを主な対象としていません。</p>
+
+  <h2 id="change">10. 変更</h2>
+  <p>このポリシーを変える時は、このページで知らせます。大きな変更（情報を外に送る先が増えるなど）の時は、アプリの中でも知らせます。</p>
+
+  <h2 id="contact">11. お問い合わせ</h2>
+  <p>ミールタイムライン 運営メール: <a href="mailto:anohiapp@gmail.com">anohiapp@gmail.com</a></p>
+
+  <h2 id="en">English summary</h2>
+  <p>Meal Timeline (ミールタイムライン) has no server of its own and the developer does not receive any user data. Your meals (photo, time, time zone, location and place name, meal slot, your words, what you ate, AI readings and your corrections) are stored on your phone and may be included in your device backups. Photos are redrawn by the app as 2000 px JPEGs without embedded metadata (such as GPS location); photos that cannot be redrawn are kept as they are and are never uploaded. Speech recognition uses Apple's iOS speech recognition (on-device when supported) on iPhone, and the speech recognition service selected on the device (Google on most devices) on Android. Place names are looked up with Apple's geocoding service on iPhone and the device's geocoding service on Android. The map loads images for the area shown from Apple (iPhone) or OpenStreetMap (Android).</p>
+  <p>If you choose "Connect to Google", the app requests only the drive.file scope, writes copies of your meals to a spreadsheet in your own Google Drive (the Voice Timeline spreadsheet if you have one, otherwise a new one named "ミールタイムライン"), uploads the app-made JPEGs to a folder named "ミールタイムライン 写真" in your Drive, and reads back only the "AI reading" columns that your own AI writes. Meal Timeline's use and transfer of information received from Google APIs to any other app will adhere to the Google API Services User Data Policy, including the Limited Use requirements. If you enter your own AI API key, the photo, your words, the meal slot and time (never the location) are sent directly to the provider you chose. The app contains no ads, analytics or tracking. Contact: anohiapp@gmail.com</p>
+</main>
+</body>
+</html>

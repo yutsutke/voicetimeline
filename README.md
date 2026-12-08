@@ -6,3 +6,13 @@ iPhone アプリ「ボイスタイムライン（ボイライン）」のホー�
 - プライバシーポリシー: `privacy.html` → https://yutsutke.github.io/voicetimeline/privacy.html
 
 ページの元はアプリのリポジトリ（非公開）の `site/` にあります。直す時はそちらを直して、ここへ写します。
+
+## ミールタイムライン（姉妹アプリ）
+
+食事の記録アプリ「ミールタイムライン（ミールライン）」のページは `mealtimeline/` にあります。
+
+- ホーム: https://yutsutke.github.io/voicetimeline/mealtimeline/
+- 使い方: https://yutsutke.github.io/voicetimeline/mealtimeline/help.html
+- プライバシーポリシー: https://yutsutke.github.io/voicetimeline/mealtimeline/privacy.html
+
+ページの元はミールタイムラインのリポジトリ（非公開）の `site/` です。

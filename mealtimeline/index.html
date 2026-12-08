@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ミールタイムライン</title>
+<meta name="description" content="開いたら、もうカメラ。撮った瞬間に、時刻と場所と一緒に食事が1件残る。何を食べたかは、あとで自分の AI か自分の言葉で。食事の記録アプリ。">
+<link rel="alternate" type="text/plain" href="llms.txt" title="AI 向けの目次">
+<style>
+  :root { --bg: #fbfaf7; --surface: #ffffff; --ink: #1d1c1a; --sub: #6b675f; --line: #e4e0d8; --accent: #b5562b; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #151514; --surface: #1f1e1c; --ink: #ecebe7; --sub: #a29e95; --line: #34322e; --accent: #e08a5c; }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--ink); }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", system-ui, sans-serif; line-height: 1.8; padding: 32px 16px 64px; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 30px; margin: 0; }
+  .catch { color: var(--sub); margin: 4px 0 24px; }
+  h2 { font-size: 18px; margin: 32px 0 8px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; margin: 10px 0; }
+  .card strong { color: var(--accent); }
+  a { color: var(--accent); }
+  footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--sub); font-size: 14px; }
+  p, li { overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main>
+  <h1>ミールタイムライン</h1>
+  <p class="catch">撮るだけで残る、食事の記録</p>
+
+  <p>食べる前に撮るだけ。押した瞬間に、撮った時刻と場所と一緒に1件残ります。何を食べたかは、あとで自分の AI（Claude など）か、自分の言葉で埋まります。カロリーや栄養素の数字は作りません。</p>
+
+  <h2>できること</h2>
+  <div class="card"><strong>📷 撮る・🖼 選ぶ</strong><br>撮った瞬間に残ります。前に撮った写真は、その写真の撮影時刻と場所で残ります。写真なしで、声か文字だけでも残せます。</div>
+  <div class="card"><strong>🤖 何を食べたかは、あとで</strong><br>自分の AI のキーで撮ってすぐ読ませる・Google スプレッドシートに写して自分の AI に読ませる・自分の言葉で書く、の3つの道があります。</div>
+  <div class="card"><strong>🎤 付け足す・🗣 声で直す・↩ 戻す</strong><br>「ご飯は半分残した」と付け足したり、「ご飯じゃなくて玄米」と声で直したり。何段でも戻せます。</div>
+  <div class="card"><strong>📜 リスト・🗺 地図</strong><br>日付ごとのリストと、食べた場所の地図。期間で絞れます。</div>
+  <div class="card"><strong>📗 自分の Google スプレッドシートへ</strong><br>ボイスタイムラインを使っていれば、同じ表に「食事」シートが増えます。</div>
+
+  <h2>あなたの記録は、あなたのもの</h2>
+  <p>運営者はサーバーを持たず、あなたの写真・時刻・場所を受け取りません。くわしくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。使い方は<a href="help.html">使い方のページ</a>に全部あります。</p>
+
+  <footer>
+    <a href="help.html">使い方</a> ・ <a href="privacy.html">プライバシーポリシー</a> ・ <a href="mailto:anohiapp@gmail.com">お問い合わせ</a><br>
+    © 2026 ミールタイムライン 運営
+  </footer>
+</main>
+</body>
+</html>

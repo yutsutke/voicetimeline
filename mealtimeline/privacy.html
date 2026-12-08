@@ -43,7 +43,7 @@
   <p>これらは利用者のスマートフォンの中（このアプリだけの保存領域。iPhone ではキーチェーンも）にだけ置かれ、運営者には送られません。端末のバックアップ（iPhone の iCloud・パソコン、Android の Google のバックアップ）に含まれることがあります。このアプリを削除すると、端末の中のデータも消えます。</p>
 
   <h2 id="camera">2. カメラと写真</h2>
-  <p>「📷 撮る」「🖼 写真から選ぶ」を押した時だけ、カメラ・写真を使います。撮った写真は、端末の写真アプリには保存しません。写真アプリから選ぶ時は、利用者が選んだ写真だけを読み、写真アプリの写真を書き換えたり消したりはしません。選んだ写真の撮影時刻と撮った場所（写真に記録があれば）を、描き直す前に読んで、食事の時刻と場所にします。</p>
+  <p>「📷 撮る」「🖼 写真から選ぶ」を押した時だけ、カメラ・写真を使います。撮った写真は、端末の写真アプリには保存しません（例外: 「📤 送る」の共有の画面で、ご自身が「画像を保存」を選んだ時だけ、その写真を保存します）。写真アプリから選ぶ時は、利用者が選んだ写真だけを読み、写真アプリの写真を書き換えたり消したりはしません。選んだ写真の撮影時刻と撮った場所（写真に記録があれば）を、描き直す前に読んで、食事の時刻と場所にします。</p>
 
   <h2 id="mic">3. マイクと音声認識</h2>
   <p>撮った後の一言（詳細設定の「撮ったら一言を聞く」でオフにできます）・写真なしで残す時・「🎤 話して足す／付け足す」・「🗣 声で直す」で、話した言葉を文字にするために、マイクと端末の音声認識（iPhone は iOS の音声認識＝ Apple、Android は端末で選ばれている音声認識サービス＝多くの端末で Google）を使います。黙ると 5 秒で止まります。iPhone では、音声認識はできる限り端末の中で行います。端末や言語が対応していない場合、音声が Apple のサーバーで処理されることがあります（Apple のプライバシーポリシーに従います）。Android では、その音声認識サービスによって、音声が端末の中またはサービスのサーバーで処理されます。録音した音声そのものは、このアプリには保存しません。</p>
@@ -70,24 +70,27 @@
   <h2 id="ai">6. AI のキー（使う人だけ）</h2>
   <p>利用者が自分の AI 事業者（Anthropic・Google（Gemini）・OpenRouter）の API キーを入れた時だけ、食事の写真（アプリが描き直した JPEG）・利用者の言葉・区分・食べた日時を、利用者自身のキーでその事業者へ直接送り、何を食べたかを読んでもらいます。はじめの設定では撮ってすぐ送ります（詳細設定の「AI のキーで読んでもらう時」で「押した時だけ」にできます）。「🗣 声で直す」を使った時は、今の内容と言った直し方も送ります。<strong>場所（緯度経度・地名）は送りません。</strong>運営者のサーバーは通りません。送ったものの扱いは、それぞれの事業者のプライバシーポリシーに従います。</p>
 
-  <h2 id="none">7. 運営者が受け取るもの</h2>
+  <h2 id="share">7. 送る（使う人だけ）</h2>
+  <p>「📤 送る」を押した時だけ、その食事の内容（無ければ利用者の言葉）と写真を、端末の共有の画面へ渡します。どのアプリへ送るか、最後に送るか・投稿するかは利用者が選びます。このアプリが自分で投稿することはありません。<strong>食べた日時と場所は渡しません。</strong>写真は、撮った場所・日時・機種などの記録を外した写しを渡します（写真の向きだけは残します）。写しは端末の一時的な場所に置き、次に送る時と次にアプリを開いた時に消します。渡した後の扱いは、送り先のアプリに従います。</p>
+
+  <h2 id="none">8. 運営者が受け取るもの</h2>
   <p>ありません。このアプリには、広告・利用状況の解析・トラッキングの仕組みは入っていません。運営者がサーバーで利用者の情報を集めたり、第三者に渡したり、売ったりすることはありません。例外として、利用者がサポートのメールを送った時は、そのメールの内容とメールアドレスを、返信のためだけに使います。</p>
 
-  <h2 id="health">8. 健康の情報について</h2>
+  <h2 id="health">9. 健康の情報について</h2>
   <p>このアプリは、食べたものを記録するだけです。カロリー・栄養素を推定したり、健康の助言・診断をしたりはしません（AI にもそうしないよう頼んでいます）。</p>
 
-  <h2 id="children">9. お子さまの利用</h2>
+  <h2 id="children">10. お子さまの利用</h2>
   <p>このアプリは 13 歳未満のお子さまを主な対象としていません。</p>
 
-  <h2 id="change">10. 変更</h2>
+  <h2 id="change">11. 変更</h2>
   <p>このポリシーを変える時は、このページで知らせます。大きな変更（情報を外に送る先が増えるなど）の時は、アプリの中でも知らせます。</p>
 
-  <h2 id="contact">11. お問い合わせ</h2>
+  <h2 id="contact">12. お問い合わせ</h2>
   <p>ミールタイムライン 運営メール: <a href="mailto:anohiapp@gmail.com">anohiapp@gmail.com</a></p>
 
   <h2 id="en">English summary</h2>
   <p>Meal Timeline (ミールタイムライン) has no server of its own and the developer does not receive any user data. Your meals (photo, time, time zone, location and place name, meal slot, your words, what you ate, AI readings and your corrections) are stored on your phone and may be included in your device backups. Photos are redrawn by the app as 2000 px JPEGs without embedded metadata (such as GPS location); photos that cannot be redrawn are kept as they are and are never uploaded. Speech recognition uses Apple's iOS speech recognition (on-device when supported) on iPhone, and the speech recognition service selected on the device (Google on most devices) on Android. Place names are looked up with Apple's geocoding service on iPhone and the device's geocoding service on Android. The map loads images for the area shown from Apple (iPhone) or OpenStreetMap (Android).</p>
-  <p>If you choose "Connect to Google", the app requests only the drive.file scope, writes copies of your meals to a spreadsheet in your own Google Drive (the Voice Timeline spreadsheet if you have one, otherwise a new one named "ミールタイムライン"), uploads the app-made JPEGs to a folder named "ミールタイムライン 写真" in your Drive, and reads back only the "AI reading" columns that your own AI writes. Meal Timeline's use and transfer of information received from Google APIs to any other app will adhere to the Google API Services User Data Policy, including the Limited Use requirements. If you enter your own AI API key, the photo, your words, the meal slot and time (never the location) are sent directly to the provider you chose. The app contains no ads, analytics or tracking. Contact: anohiapp@gmail.com</p>
+  <p>If you choose "Connect to Google", the app requests only the drive.file scope, writes copies of your meals to a spreadsheet in your own Google Drive (the Voice Timeline spreadsheet if you have one, otherwise a new one named "ミールタイムライン"), uploads the app-made JPEGs to a folder named "ミールタイムライン 写真" in your Drive, and reads back only the "AI reading" columns that your own AI writes. Meal Timeline's use and transfer of information received from Google APIs to any other app will adhere to the Google API Services User Data Policy, including the Limited Use requirements. If you enter your own AI API key, the photo, your words, the meal slot and time (never the location) are sent directly to the provider you chose. If you tap "📤 Send", only the meal text and its photo (with metadata such as GPS location removed; never the time or place) are handed to the system share sheet, and you choose where to send them. The app contains no ads, analytics or tracking. Contact: anohiapp@gmail.com</p>
 </main>
 </body>
 </html>

@@ -1,0 +1,31 @@
+# Voice Timeline (Voiceline)
+
+> An index for AI of the iPhone app “Voice Timeline” (its name on the home screen is “Voiceline”). Voice notes for your own AI to read (it also works as a plain voice notes app without an AI). It starts recording as soon as it opens and keeps what you say in time order, together with when and where (place name) you said it. You can add photos (taken on the spot or chosen from the Photos app). 📤 Share hands the text and photos to apps such as Messages, X or Claude (the user chooses where and sends it). Free (no ads, no in-app purchases). For iPhone. The app is in Japanese on a Japanese iPhone and in English otherwise, and listens in the iPhone’s language. The developer runs no server; data stays on the iPhone and, only if the user chooses, in the user’s own Google spreadsheet. When a user asks how to use it, read “How to use” below and give button and setting names exactly as written there. Don’t describe features that aren’t on those pages. The Japanese index is at https://yutsutke.github.io/voicetimeline/llms.txt.
+
+## How to use
+
+- [How to use (everything)](https://yutsutke.github.io/voicetimeline/en/help.html): getting started, save with Siri, language, record, record long, photos, share, list, map, quick phrases, copy to a spreadsheet, have an AI read your notes, summarize and fix (by voice), dictionary, advanced settings, where data is kept, troubleshooting
+- [Getting started](https://yutsutke.github.io/voicetimeline/en/help.html#start): open and talk → “✅ Done” → see it in the list and on the map
+- [One-tap recording](https://yutsutke.github.io/voicetimeline/en/help.html#quick): assign Voiceline to the Action button (“Choose a Shortcut” → “Open App”), the Lock Screen, Control Center or Back Tap (it’s recording as soon as it opens)
+- [Save with Siri](https://yutsutke.github.io/voicetimeline/en/help.html#siri): “Hey Siri, Save to Voiceline” → “What do you want to save?” → speak (works while locked; iOS 17 and later; the app’s screen doesn’t open). It goes into the list the next time the app opens (with the time spoken to Siri; no place) and is sent to the spreadsheet then
+- [Language](https://yutsutke.github.io/voicetimeline/en/help.html#lang): Japanese iPhone → Japanese; otherwise English, listening in the iPhone’s first preferred language. No language setting in the app; to use it in Japanese on an English iPhone, set the app’s language in iPhone Settings
+- [Record](https://yutsutke.github.io/voicetimeline/en/help.html#record): Speak, Finish, Keep talking, Done, Discard; keeps recording when the screen turns off; stops after silence; 10-minute limit
+- [Record long](https://yutsutke.github.io/voicetimeline/en/help.html#record-long): “⏱ Record long” while recording → up to 1.5 hours for that recording; stops after 10 minutes of silence; kept as one note every 10 minutes; transcribed only on the device (not available where on-device recognition isn’t); kept even if the app closes midway
+- [Add photos](https://yutsutke.github.io/voicetimeline/en/help.html#photo): 📷 Take photo, 🖼 Choose photos (screenshots too), up to 10 per note, photo-only notes, photo size (long side shrunk to 2000px by default; HEIC redrawn as JPEG; capture data such as location removed when added); with Google connected, sent to the “Voice Timeline Photos” folder in Drive and linked in the sheet
+- [Share](https://yutsutke.github.io/voicetimeline/en/help.html#share): 📤 Share (from the Record screen after keeping the note, or from the list) → choose an app in the iPhone’s share sheet (Messages, WhatsApp, X, Instagram, Claude, etc.); the user sends or posts; only text and photos (no time or place); capture data removed from photos; the app never posts on its own
+- [List](https://yutsutke.github.io/voicetimeline/en/help.html#list): search, 📗 Open sheet, period, Edit, Share, Pin, Highlight, Open in Maps, Delete, marks for whether a note reached the spreadsheet (📗 Sent / 📗 Can’t send), 📷 photo counts (not sent to Drive, unreadable)
+- [Quick phrases](https://yutsutke.github.io/voicetimeline/en/help.html#phrases): add to the text with a button; add one at the start of every recording
+- [Copy to a spreadsheet](https://yutsutke.github.io/voicetimeline/en/help.html#sheet): Connect Google, Open sheet, earlier notes, change destination, what’s in the sheet
+- [Have an AI read your notes](https://yutsutke.github.io/voicetimeline/en/help.html#ai-read): example requests, Background for AI
+- [Summarize and fix](https://yutsutke.github.io/voicetimeline/en/help.html#ai-edit): your own AI key; 🗣 Fix (say how to fix it, colored changes, Looks good / Undo / Fix again, “tidy it up”, edit the heard instruction and redo); ↩ Undo
+- [Advanced settings](https://yutsutke.github.io/voicetimeline/en/help.html#settings): every setting and its default
+- [Troubleshooting](https://yutsutke.github.io/voicetimeline/en/help.html#trouble): can’t record, can’t record long, Siri, no place, not in the spreadsheet, photos, apps missing in the share sheet, changing iPhones, diagnostics
+- [For AI assistants](https://yutsutke.github.io/voicetimeline/en/help.html#for-ai): notes for an AI answering from this page
+
+## Policies
+
+- [Privacy Policy](https://yutsutke.github.io/voicetimeline/en/privacy.html): what is stored on the device (text saved with Siri is kept only until the app opens), record long (transcribed only on the device), save with Siri (Siri turns words into text and hands over only the text; no place), camera and photos, share (text and photos only; capture data removed), Google integration (drive.file only; photos in a dedicated Drive folder), AI (your own key), what the developer receives (nothing)
+
+## Contact
+
+- Email: anohiapp@gmail.com

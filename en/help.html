@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to use | Voice Timeline</title>
+<meta name="description" content="Everything about using the iPhone app Voice Timeline (Voiceline): recording, list, map, quick phrases, copying to Google Sheets, reading with AI, summarize and fix, dictionary, advanced settings and troubleshooting.">
+<link rel="alternate" type="text/plain" href="llms.txt" title="Index for AI">
+<link rel="alternate" hreflang="ja" href="https://yutsutke.github.io/voicetimeline/help.html">
+<link rel="alternate" hreflang="en" href="https://yutsutke.github.io/voicetimeline/en/help.html">
+<style>
+  :root { --bg: #fbfaf7; --surface: #ffffff; --ink: #1d1c1a; --sub: #6b675f; --line: #e4e0d8; --accent: #2f6f62; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #151514; --surface: #1f1e1c; --ink: #ecebe7; --sub: #a29e95; --line: #34322e; --accent: #5fb3a1; }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--ink); }
+  body { font-family: -apple-system, BlinkMacSystemFont, system-ui, sans-serif; line-height: 1.8; padding: 24px 16px 64px; }
+  main { max-width: 760px; margin: 0 auto; }
+  h1 { font-size: 26px; margin: 8px 0 4px; }
+  h2 { font-size: 20px; margin: 36px 0 8px; padding-top: 16px; border-top: 1px solid var(--line); }
+  h3 { font-size: 17px; margin: 22px 0 6px; }
+  p, li, td, th { overflow-wrap: anywhere; }
+  .sub { color: var(--sub); font-size: 14px; }
+  a { color: var(--accent); }
+  ul, ol { padding-left: 1.4em; }
+  .box { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; }
+  table { border-collapse: collapse; width: 100%; font-size: 15px; margin: 8px 0; }
+  th, td { border: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: top; }
+  th { background: var(--surface); }
+  nav ol { columns: 2; column-gap: 24px; }
+  @media (max-width: 520px) { nav ol { columns: 1; } }
+  code { font-size: 0.95em; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="./">Voice Timeline</a> · <a href="privacy.html">Privacy Policy</a> · <a href="../help.html" hreflang="ja" lang="ja">日本語</a></p>
+  <h1>How to use</h1>
+  <p class="sub">Everything about the iPhone app “Voice Timeline” (its name on the home screen is “Voiceline”). December 2026 edition.</p>
+
+  <div class="box">
+    <p><strong>Asking an AI</strong>: ask your own AI (Claude, etc.) “Read <code>https://yutsutke.github.io/voicetimeline/en/help.html</code> and tell me how to use Voice Timeline”, and it will read this page to answer. In the app, “⚙ Settings” → “❓ How to use” → “🤖 Ask your AI” copies this request for you.</p>
+  </div>
+
+  <nav aria-label="Contents">
+    <h2 id="toc">Contents</h2>
+    <ol>
+      <li><a href="#start">Getting started</a></li>
+      <li><a href="#quick">One-tap recording (Action button, Lock Screen)</a></li>
+      <li><a href="#siri">Save with Siri (even while locked)</a></li>
+      <li><a href="#lang">Language of the app and of listening</a></li>
+      <li><a href="#record">Record</a></li>
+      <li><a href="#record-long">Record long (meetings, lectures; up to 1.5 hours)</a></li>
+      <li><a href="#photo">Add photos</a></li>
+      <li><a href="#share">Share (to other apps)</a></li>
+      <li><a href="#list">List</a></li>
+      <li><a href="#map">Map</a></li>
+      <li><a href="#phrases">Quick phrases</a></li>
+      <li><a href="#sheet">Copy to a spreadsheet</a></li>
+      <li><a href="#ai-read">Have an AI read your notes</a></li>
+      <li><a href="#ai-edit">Summarize and fix (by voice)</a></li>
+      <li><a href="#dict">Dictionary</a></li>
+      <li><a href="#settings">Advanced settings</a></li>
+      <li><a href="#data">Where your data is kept</a></li>
+      <li><a href="#trouble">Troubleshooting</a></li>
+      <li><a href="#for-ai">For AI assistants (reading this page to answer)</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="start">1. Getting started</h2>
+  <p>There are only three things to remember.</p>
+  <ol>
+    <li><strong>Open it and talk.</strong> As soon as you open the app, it’s already listening (“Listening” at the top of the screen). What you say turns into text right away.</li>
+    <li><strong>When you’re done, tap “✅ Done”.</strong> It’s kept as a note, together with the time and place (place name) where you spoke.</li>
+    <li><strong>See what you kept in “📜 List” and “🗺 Map”.</strong></li>
+  </ol>
+  <p>The first time you open the app, three cards explain why it uses the microphone, speech recognition and location. When you tap “Start”, your iPhone asks for permission; tap “Allow”. If you don’t want to keep places, turn off “Keep where I spoke” on the second card.</p>
+  <p>Along the bottom of the screen are four tabs: <strong>🎤 Record</strong>, <strong>📜 List</strong>, <strong>🗺 Map</strong> and <strong>⚙ Settings</strong>. You can use the app without changing any settings.</p>
+  <p>You can also open it by saying “Hey Siri, open Voiceline” (once it opens, it’s already recording).</p>
+  <h3 id="quick">One-tap recording (Action button, Lock Screen, Control Center)</h3>
+  <p>Opening the app starts recording. So if you assign Voiceline to one of your iPhone’s “open an app” buttons, you can start talking with one press (no app settings needed). Button names may differ slightly between iOS versions.</p>
+  <ul>
+    <li><strong>Action button</strong> (iPhone 15 Pro, 15 Pro Max, and iPhone 16 and later): iPhone Settings → “Action Button” → swipe to “Shortcut” → tap <strong>“Choose a Shortcut”</strong> below it → “Open App” → “Voiceline”. When it shows “Open Voiceline”, you’re done.
+      <br>If you can’t find “Open App”, first make a shortcut in the <strong>Shortcuts</strong> app: Shortcuts → “+” → “Add Action” → “Open App” → tap “App” and choose “Voiceline” → name it “Voiceline” and tap Done. Then go to Settings → “Action Button” → “Shortcut” → “Choose a Shortcut” and pick the shortcut you just made.</li>
+    <li><strong>Lock Screen</strong> (iOS 18 and later): touch and hold the Lock Screen → “Customize” → Lock Screen → remove one of the bottom buttons (flashlight or camera) with “−” → “+” → “Open App” → “Voiceline”. After you press it, the app opens once you unlock with Face ID or similar.</li>
+    <li><strong>Control Center</strong> (iOS 18 and later): open Control Center, touch and hold an empty spot → “Add a Control” → “Open App” → “Voiceline”.</li>
+  </ul>
+  <p>On an iPhone without an Action button, <strong>Back Tap</strong> does the same: Settings → “Accessibility” → “Touch” → “Back Tap” → “Double Tap” → the “Voiceline” shortcut you made above. Tap the back of your iPhone twice to open it.</p>
+  <p>It starts recording right away when “Start recording when opened” in Advanced settings is on (it is by default).</p>
+  <h3 id="siri">Save with Siri (even while locked)</h3>
+  <p>You can save a note just by talking to Siri, without unlocking your iPhone (iOS 17 and later). The app’s screen doesn’t open.</p>
+  <ol>
+    <li>Say “Hey Siri, <strong>Save to Voiceline</strong>” (“Save a note to Voiceline”, “Take a note in Voiceline” and “New Voiceline note” work too).</li>
+    <li>Siri asks “What do you want to save?”. Say what you want to keep.</li>
+    <li>When Siri answers “Saved. It will be in your list the next time you open Voiceline.”, you’re done.</li>
+  </ol>
+  <ul>
+    <li>The next time you open Voiceline, it goes into 📜 List as a note (you’ll see “🎙 Added N notes saved with Siri”). The time is when you spoke to Siri. Words like “tomorrow” count from the day you spoke.</li>
+    <li>No place is kept (the app doesn’t get your location while locked). The list shows “📍 location unavailable”.</li>
+    <li>If you’re <a href="#sheet">copying to a spreadsheet</a>, it’s sent to the spreadsheet when you open the app.</li>
+    <li>The <a href="#phrases">quick phrase added at the start</a> isn’t added (only when you start recording in the app).</li>
+    <li>Siri (Apple) turns your words into text. How Siri hears you follows your iPhone’s Siri settings, including Siri’s language.</li>
+    <li>After restarting your iPhone, you can’t save until you’ve unlocked it once (Siri says “Can’t save yet. Unlock your iPhone once, then say it again.”).</li>
+  </ul>
+
+  <h3 id="lang">Language of the app and of listening</h3>
+  <p>If your iPhone’s language is Japanese, the app is in Japanese and listens in Japanese. Otherwise, the app is in English and listens in your iPhone’s language (the first one in Settings → “General” → “Language &amp; Region” → “Preferred Languages”). For example, on a Spanish iPhone you can speak Spanish. If your iPhone has no speech recognition for that language, the app tells you. The home screen name is “Voiceline” (“ボイライン” on a Japanese iPhone).</p>
+  <p>There’s no language setting inside the app. If your iPhone is in English but you want to use this app in Japanese, open “Voiceline” in your iPhone’s Settings (from iOS 18, under Settings → “Apps”) and choose “Japanese” under “Language”. Both the screen and listening switch to Japanese. If you don’t see “Language”, add Japanese to “Preferred Languages” in Settings → “General” → “Language &amp; Region”.</p>
+
+  <h2 id="record">2. Record (🎤 Record)</h2>
+  <h3 id="record-basic">Speak, finish, discard</h3>
+  <ul>
+    <li><strong>🎤 Speak</strong>: when not recording, starts listening. While recording, it changes to “⏹ Finish”.</li>
+    <li><strong>⏹ Finish</strong>: stops recording. The text stays in the box (it isn’t kept as a note yet).</li>
+    <li><strong>🎤 Keep talking</strong>: adds more to the note you’re writing.</li>
+    <li><strong>✅ Done</strong>: keeps it as a note. You’ll see something like “Saved 14:32 · 📍 Shibuya”.</li>
+    <li><strong>📤 Share</strong>: keeps it as a note, then opens a screen to send the text and photos to another app (Messages, WhatsApp, X, Claude, etc.) (<a href="#share">Share</a>).</li>
+    <li><strong>✕ Discard</strong>: throws away what you’re writing. To avoid mistakes, tap it twice (the first tap shows “Tap again to discard”).</li>
+  </ul>
+  <p>You can edit the text in the box by hand. Words still being recognized appear in a lighter color. While recording, the box turns red and the bar next to “Listening” grows with your voice.</p>
+  <h3 id="record-background">Keeps recording when the screen turns off</h3>
+  <p>If the screen turns off while you’re talking (auto-lock, the side button, switching to another app), it keeps recording. It stops only in these three cases:</p>
+  <ul>
+    <li>When you tap “⏹ Finish”</li>
+    <li>After 30 seconds without speech (change the time with “Stop recording after silence” in <a href="#settings">Advanced settings</a>). What you said is kept, so you can go on with “🎤 Keep talking”</li>
+    <li>After 10 minutes (1.5 hours if you tapped <a href="#record-long">⏱ Record long</a>)</li>
+  </ul>
+  <p>The audio itself is not kept. Only the text remains. If the app is closed in the middle, the next time you open it, it keeps what had been heard up to then (you’ll see “Saved what was being recorded last time”).</p>
+  <h3 id="record-long">Record long (meetings, lectures; up to 1.5 hours)</h3>
+  <p>While recording, “<strong>⏱ Record long (up to 1.5 hours)</strong>” appears under the buttons. Tap it to keep that recording going beyond the usual 10-minute limit.</p>
+  <ul>
+    <li>Records for <strong>up to 1.5 hours</strong>. It also stops after <strong>10 minutes</strong> without speech (10 minutes, not the time set in “Stop recording after silence”).</li>
+    <li><strong>Every 10 minutes, what you said so far is kept as one note</strong> (split at a pause). For 1.5 hours, you get a row of 10-minute notes. Each note’s time is when that part started; the place is where you started recording.</li>
+    <li>While recording, the button shows when it will stop, like “⏱ Recording long (until 14:30)”. It keeps recording when the screen turns off.</li>
+    <li>Stop it with “⏹ Finish”. The next recording goes back to the usual way.</li>
+    <li>Your words are turned into text only on the iPhone (no audio is sent to Apple’s servers). On iPhones or in situations where on-device recognition isn’t available (it depends on the language), it can’t be used and the app says so (“This iPhone can’t transcribe on the device, so it can’t record long”); normal recording continues.</li>
+    <li>If the app is closed in the middle, the next time you open it, each part is kept as its own note (you’ll see “⏱ Saved N notes from the earlier long recording”).</li>
+    <li>If a phone call or Siri interrupts, what you said so far is kept and recording continues afterwards (if it can’t continue, it keeps what you said and stops).</li>
+    <li>Long recording uses battery. For long meetings, we recommend charging while you record.</li>
+  </ul>
+  <h3 id="record-close">When you leave the app</h3>
+  <p>If “Keep recording when the screen turns off” is off, leaving the app finishes and keeps what you said so far. If it’s on, it keeps recording.</p>
+  <h3 id="photo">Add photos</h3>
+  <p>You can add photos to a note, before or after you speak, any time before you tap ✅ Done.</p>
+  <ul>
+    <li><strong>📷 Take photo</strong>: takes a photo with the camera. Photos you take don’t go into the Photos app (they’re kept only inside this app).</li>
+    <li><strong>🖼 Choose photos</strong>: picks from the Photos app. Screenshots work too. You can pick several at once.</li>
+    <li>Up to <strong>10 photos</strong> per note.</li>
+    <li><strong>You can keep photos alone</strong>. Add photos without speaking and tap “✅ Done” to make a photo-only note (the list shows “📷 N photos”).</li>
+    <li>Added photos appear small under the text box. Tap one to see it large; before ✅ Done you can take it off with “Remove” (tap twice).</li>
+    <li>While taking or choosing photos, recording stops (what you said so far is kept as text). To go on, tap “🎤 Keep talking”.</li>
+  </ul>
+  <p id="photo-size"><strong>Photo size</strong>: by default, photos are kept with the long side shrunk to 2000px (about 0.5 MB each). This saves space on your iPhone and in Drive, and sends faster. To keep the size as taken, set “Photo size” in <a href="#settings">Advanced settings</a> to “Original size” (several MB to about 10 MB each). The change applies to photos you add from then on (photos already added don’t change).<br>Photos from the Photos app may be in a format called HEIC (most iPhones). AI (Claude, etc.) may not be able to read HEIC in Drive, so the app redraws them as JPEG when you add them (even with “Original size”, it becomes a JPEG at the same size). Records such as where the photo was taken (Exif) are removed from added photos (also from photos kept as they are; the orientation is kept). Photos that couldn’t be redrawn or cleaned are kept as they are, and the app tells you so.</p>
+  <p id="photo-drive"><strong>To Google Drive</strong>: when you’re <a href="#sheet">copying to a spreadsheet</a> through Google, photos of finished notes are sent to the “Voice Timeline Photos” folder in your Google Drive. The sheet’s “Photos (Drive)” column gets a link to each photo, one per line. Without a connection, they’re sent once you’re back online. If you delete a note, or remove a photo while editing, the photo is deleted from Drive too. When not connected, photos stay only on your iPhone (with the “Set up your own receiver” option, photos aren’t sent).</p>
+
+  <h3 id="share">Share (text and photos to other apps)</h3>
+  <p>You can hand what you said and the photos you added to other apps through the iPhone’s share sheet (the same screen you use to send photos or links from other apps). Choose from the apps on your iPhone: Messages, WhatsApp, Mail, X, Instagram, Claude, and so on.</p>
+  <ul>
+    <li><strong>“📤 Share” on the Record screen</strong>: keeps what you just said as a note, then opens the share sheet (if you tap it while talking, it waits to hear the end before keeping it).</li>
+    <li><strong>“📤 Share” in the list</strong>: open a row and tap it to share a note you already kept.</li>
+    <li><strong>You choose where it goes and tap the final “Send” or “Post” yourself</strong>. This app never sends or posts anything on its own. Closing the share sheet sends nothing (you’ll see “Sharing cancelled”; from the Record screen, “Saved (sharing cancelled)”: the note is kept).</li>
+    <li><strong>Only the text and photos are shared</strong>. The time and place you spoke are not included. A photo-only note shares only photos; a note without photos shares only text.</li>
+    <li><strong>Capture data is removed from shared photos</strong>. Photo files can contain where (latitude and longitude) and when they were taken, the device model and so on. When sharing, the app hands over a copy with that removed (keeping the orientation). From version 1.0.2, it’s already removed when you add the photo (photos added earlier are cleaned when shared). Formats that can’t be cleaned (such as HEIC) are shared as they are, and the app tells you (“N photos were shared without removing capture data such as location”).</li>
+    <li>What the receiving app accepts varies. Instagram, for example, takes only photos (the text isn’t included). For a note without photos, apps that take only photos may not appear.</li>
+    <li>Choosing “Save Image” in the share sheet puts the photo into the Photos app (the first time, you’ll be asked for permission to add photos).</li>
+    <li>Photos that can no longer be found on the iPhone (shown as “unreadable” in the list) can’t be shared. You’ll see “N unreadable photos were not shared”.</li>
+  </ul>
+
+  <h2 id="list">3. List (📜 List)</h2>
+  <ul>
+    <li>Notes are grouped by the day you spoke, newest first. The number to the right of the date is how many notes that day has. Long notes show only the first two lines, then “…more (N characters)”.</li>
+    <li><strong>Search</strong>: type in the box at the top to search the text, the words as spoken and place names.</li>
+    <li id="list-open-sheet"><strong>📗 Open sheet</strong> (only when connected to a spreadsheet through Google): opens the spreadsheet you’re copying to (<a href="#sheet-open">Open sheet</a>).</li>
+    <li><strong>Period</strong>: choose from This morning, This afternoon, Today, 3 days, 1 week, All time, or Custom range (the map uses the same period).</li>
+    <li>Tap a row to open it. You see the full text, when and where you spoke, and these buttons:
+      <ul>
+        <li><strong>✏️ Edit</strong>: loads it into the Record screen to edit, by hand or by voice. Add or remove photos here too. “✅ Done” keeps your changes; “✕ Discard” restores the original.</li>
+        <li><strong>📤 Share</strong>: opens a screen to send that note’s text and photos to another app (without the time and place; <a href="#share">Share</a>).</li>
+        <li><strong>📌 Pin</strong>: keeps it at the top of the list (it shows even when a period is selected).</li>
+        <li><strong>🖍 Highlight</strong>: colors the row.</li>
+        <li><strong>🗺 Open in Maps</strong>: opens the note’s place in the Maps app.</li>
+        <li><strong>🗑 Delete</strong>: tap twice to delete (the first tap shows “Tap again to delete”). If you’re copying to a spreadsheet, it’s removed from the sheet too. Its photos are deleted from the iPhone and from Drive.</li>
+      </ul>
+      An open row shows its photos small (tap to see them large).
+    </li>
+    <li id="list-photos"><strong>📷 mark</strong>: notes with photos show “📷 count”. “not sent to Drive N” is the number not yet sent to Drive (only when connected through Google; they’re sent once you’re online). “unreadable N” means photos that can no longer be found on the iPhone (they can’t be sent to Drive).</li>
+    <li id="list-sync"><strong>📗 mark</strong> (only when copying to a spreadsheet): “📗 Sent” means it was copied to the spreadsheet. “📗 Can’t send” means it hasn’t been copied yet, for example because you’re offline (it’s still on your iPhone). It’s sent automatically once you’re online and changes to “📗 Sent”. Notes still being written have no mark.
+      <ul>
+        <li>When some notes haven’t been sent, the count and reason appear at the top of the list, and “📜 List” at the bottom gets a ⏳. “📗 Send now” tries again right away.</li>
+        <li>When sending stops working, and when the notes that hadn’t been sent are sent, a message appears once at the bottom of the screen.</li>
+      </ul>
+    </li>
+    <li>For notes you summarized or fixed, open “As spoken (N characters)” to see the words exactly as spoken. For notes changed with 🗣 Fix, “Fix history (N)” shows when and how you asked for each fix.</li>
+  </ul>
+
+  <h2 id="map">4. Map (🗺 Map)</h2>
+  <p>Tap “🗺 View on map” to see pins on the iPhone’s map where you spoke. Tap a pin, then the ⓘ in its bubble, to open that note in the list. The map shows notes from the period selected in the list.</p>
+  <p>Notes without a place (location off, no location permission) don’t appear on the map.</p>
+
+  <h2 id="phrases">5. Quick phrases</h2>
+  <p>Add a fixed phrase like “📅 Add to my calendar” to the text with one tap. Using the same wording every time makes it easier for an AI reading your spreadsheet later to see what each note asks for.</p>
+  <ul>
+    <li>Quick phrase buttons appear right under the text box on the Record screen (scroll sideways). Tapping one adds it to the last line of the text. If you’re typing, it goes in at the cursor. Tapping the same phrase twice doesn’t add it twice.</li>
+    <li>Built in: 📅 Add to my calendar / ✅ Add to my to-dos / 🛒 To buy / 💡 Idea / 🔍 Look up later.</li>
+    <li>To change them: the “✎” at the end of the row of buttons, or “⚙ Settings” → “🏷 Quick phrases”. You can add (up to 40 characters, 20 phrases), delete, reorder with ↑, and “Restore default phrases”.</li>
+    <li><strong>Add one every time you record</strong>: choose it in “⚙ Settings” → “More settings” → “⚙ Advanced settings” → “Quick phrase to add at the start of every recording”, and it’s added automatically as the first line of each new note (nothing is kept if you don’t speak; it isn’t added when you keep talking or edit). The phrase in use has a ⤒ on its button.</li>
+    <li>Quick phrases go only into the text, not into “As spoken”.</li>
+  </ul>
+
+  <h2 id="sheet">6. Copy to a spreadsheet (your own Google)</h2>
+  <p>When you connect Google, a spreadsheet named “Voice Timeline” is created in <strong>your own Google Drive</strong>, and finished notes are copied into it. Even without connecting, your notes stay on your iPhone.</p>
+  <h3 id="sheet-connect">Connect</h3>
+  <ol>
+    <li>“⚙ Settings” → “📗 Copy to a spreadsheet” → “📗 Connect Google”.</li>
+    <li>On Google’s sign-in screen, choose your account and allow access to “files this app uses”.</li>
+    <li>“Voice Timeline” appears in your Drive. The app can only touch files it created (it can’t see your other files).</li>
+  </ol>
+  <p>Once connected, each note is sent shortly after you tap ✅ Done. When you’re offline, it catches up later (you can tell whether a note was sent by the <a href="#list-sync">📗 mark</a> in the list). “Send now” sends right away.</p>
+  <h3 id="sheet-open">Open sheet</h3>
+  <p>“<strong>📗 Open sheet</strong>” opens the spreadsheet you’re copying to. The button is in two places: above the list, and inside “📗 Copy to a spreadsheet” (it appears only when connected through Google). It opens in the Google Sheets app or Safari (your iPhone decides which). With <a href="#sheet-script">your own receiver</a>, the app doesn’t know which sheet it is, so the button doesn’t appear.</p>
+  <h3 id="sheet-past">Earlier notes</h3>
+  <p>By default, <strong>only notes you make after connecting</strong> go into a new sheet. To also copy earlier notes, tap “📥 Also copy earlier notes” in the panel. To always copy everything, turn on “Copy earlier notes to a newly connected spreadsheet” in Advanced settings.</p>
+  <h3 id="sheet-change">Change destination or stop</h3>
+  <ul>
+    <li><strong>🔁 Change destination</strong>: choose from the sheets this app created / “＋ Create new” (makes “Voice Timeline 2” and so on) / “👤 Another Google account”. The previous sheet stays as it is.</li>
+    <li><strong>Cancel</strong> (the last button in the panel): stops copying and disconnects Google. The sheet’s contents stay.</li>
+  </ul>
+  <h3 id="sheet-table">What’s in the sheet</h3>
+  <table>
+    <tr><th>Tab</th><th>Contents</th></tr>
+    <tr><td>Notes</td><td>One row per note. Columns: Spoken at, Text, Photos (Drive), Place, Latitude, Longitude, As spoken (only when different from the text), Why no place, id, Spoken at (UTC), Updated (UTC). The photo column has links to the photos in Drive, one per line. Rows are in the order spoken.</td></tr>
+    <tr><td>About</td><td>What each column means.</td></tr>
+    <tr><td>Background for AI</td><td>Created only when you write “Background for AI” in the app (<a href="#ai-read">next section</a>).</td></tr>
+  </table>
+  <p>The sheet is a copy. Edits in the sheet don’t go back to the app. When you edit a note in the app, its row in the sheet is rewritten. Columns from the 12th onward are yours (for notes and so on; the app doesn’t write there).</p>
+  <p>A sheet created while the app was in Japanese keeps its Japanese names (“ボイスタイムライン”, the “つぶやき” tab and so on). The columns mean the same.</p>
+  <h3 id="sheet-script">Set up your own receiver (advanced)</h3>
+  <p>Instead of signing in to Google, you can put a Google Apps Script receiver in a spreadsheet you prepare yourself. The steps are under “Set up your own receiver” in “📗 Copy to a spreadsheet” (about 5 minutes on a computer). With this option, “Background for AI” isn’t written to the sheet.</p>
+
+  <h2 id="ai-read">7. Have an AI read your notes</h2>
+  <p>If you copy to a spreadsheet, an AI such as Claude can read it.</p>
+  <ol>
+    <li>Connect Google Drive on the AI’s side (in Claude: Settings → Connectors → Google Drive; only once).</li>
+    <li>In the app, “📗 Copy to a spreadsheet” → “🤖 Read with Claude” has ready-to-use requests (Sum up yesterday, Pick out to-dos, Pick up quick phrases, A year ago today, By place, How my thinking changed, Tidy up long recordings). Copy one with 📋 and send it to your AI.</li>
+  </ol>
+  <p id="ai-tidy-long"><strong>Having long recordings tidied</strong>: notes kept with <a href="#record-long">⏱ Record long</a> are the words as spoken (misrecognized words, filler words and words repeated at the joins may remain). Copy “Tidy up long recordings” from “🤖 Read with Claude”, replace “(date here)” with the day you recorded, and send it to Claude. Claude writes the tidied text to another tab, “Tidied copy”, in the same spreadsheet. The text in the “Notes” tab and the notes in the app are not changed (tidying happens only when you ask). For Claude to write to the sheet, Claude needs a connector that can write to Google Sheets. If it can’t, you can ask it to “show the tidied text in your reply”.</p>
+  <h3 id="premise">Background for AI</h3>
+  <p>In “📗 Copy to a spreadsheet” → “🧭 Background for AI”, you can write text for the AI that reads your sheet. If you’re connected through Google, it’s also written to the sheet’s “Background for AI” tab, so the AI knows what the sheet is, what each quick phrase asks for, and who you are, without you saying it every time.</p>
+  <ul>
+    <li>“Insert template” fills in how to read the sheet, how to count dates, and what your current quick phrases mean. Replace the parts in ( ) with your own details.</li>
+    <li>You can also copy it with 📋 and paste it into your AI’s settings (such as Claude’s project instructions).</li>
+    <li>Up to 4,000 characters and 200 lines.</li>
+  </ul>
+
+  <h2 id="ai-edit">8. Summarize and fix (your own AI key)</h2>
+  <p>When you enter your own AI key, “📝 Summarize” and “🗣 Fix” appear on the Record screen.</p>
+  <ul>
+    <li>Where to enter the key: “⚙ Settings” → “More settings” → “⚙ AI settings (summarize, fix)”. Choose the AI provider from Anthropic, Google (Gemini) or OpenRouter. “📋 List models”, “Test connection” and “Delete key” are here too.</li>
+    <li>Only when you tap, the text (for a fix, also the instruction you spoke and the date of the note) is sent directly to the AI provider you chose, with your key. Charges follow that provider’s terms and go to your key.</li>
+    <li>The AI answers in the language of the note (it doesn’t translate).</li>
+  </ul>
+  <h3 id="fix">🗣 Fix (fix by voice)</h3>
+  <ol>
+    <li>Tap “🗣 Fix” and recording starts right away. Say how to fix it (for example, “change tomorrow to the day after tomorrow” or “change Tanaka to Taguchi”). If you tap it while recording, what you said so far goes into the text first.</li>
+    <li>When you finish, the AI fixes the whole text and returns it. Changes are colored (deleted characters are struck through, added ones are yellow).</li>
+    <li>“Looks good” returns to the editable box (the fix is already in the text). Tapping the colored text does the same, putting the cursor where you tapped. “Undo” goes back to before the fix. “Fix again” fixes the fixed text further. You can repeat as often as you like.</li>
+  </ol>
+  <p id="fix-text"><strong>Editing the heard instruction as text</strong></p>
+  <ul>
+    <li>The instruction the app heard appears in a box in the fix panel. If it was misheard, edit the box and tap “✏️ Redo with the edited instruction”. The current fix is undone and the fix is redone <strong>from the text before fixing</strong> (not stacked on top).</li>
+    <li>If the redo ends in a question or finds nothing to fix, the earlier fix stays (you can revert it with “Undo”).</li>
+    <li>If your voice wasn’t heard, type the instruction in the box and send it with “✏️ Fix with this”. If it couldn’t be sent (no signal, etc.), “✏️ Send again” appears.</li>
+    <li>A typed instruction is sent as typed (the dictionary isn’t applied). The fix history marks it “(typed)”.</li>
+  </ul>
+  <ul>
+    <li>The AI changes only what the instruction is about. Other wording, order and length stay the same. When you rename something or change a date, it changes every matching place and keeps things consistent (if a date changes, so does the weekday). Words like “tomorrow” count from the day the note was spoken.</li>
+    <li>If it can’t tell where to fix (you said words not in the text, or two or more places match), it doesn’t change anything and shows “Please say a bit more about what to fix”. Use “🎙 Say it again” to rephrase.</li>
+    <li>Saying “tidy it up” fixes misrecognized words, adds punctuation, removes filler words and removes repeated restarts.</li>
+    <li>Your spoken instruction doesn’t go into the text or into “As spoken”.</li>
+    <li>The fix history (when, what you said, the text before and after) is kept with the note on this device (the latest 20). Open a row in the list to see it under “Fix history”. It isn’t copied to the spreadsheet.</li>
+    <li>In a browser on a computer without a microphone, type the instruction in the fix panel’s box (typing it in “Type instead” below works too).</li>
+  </ul>
+  <ul>
+    <li><strong>↩ Undo</strong>: steps back through summaries and fixes, newest first, as many steps as you like (it shows a count, like “↩ Undo (2)”). A fix can be undone even after ✅ Done, by opening the note with “✏️ Edit” in the list. If you added or edited text after the AI, that is undone too, so you’ll be asked to tap again.</li>
+    <li>The words exactly as spoken (As spoken) are always kept.</li>
+  </ul>
+
+  <h2 id="dict">9. Dictionary (mishearings, shortcuts)</h2>
+  <p>“⚙ Settings” → “More settings” → “📖 Dictionary”. Register names that tend to be misheard or words that are hard to say, and after you speak they’re replaced with the spelling you chose (for example, “voice line” → “Voiceline”). They’re also given to speech recognition as “words that may come up”, so they’re heard more easily. Phrases need at least 2 characters (shorter ones appear inside other words and get replaced by mistake). The dictionary stays on your iPhone.</p>
+
+  <h2 id="settings">10. Advanced settings</h2>
+  <p>“⚙ Settings” → “More settings” → “⚙ Advanced settings”. You can use the app without touching them.</p>
+  <table>
+    <tr><th>Setting</th><th>Default</th><th>What changes</th></tr>
+    <tr><td>Start recording when opened</td><td>On</td><td>Off: records only when you tap 🎤.</td></tr>
+    <tr><td>Keep recording when the screen turns off</td><td>On</td><td>Off: when the screen turns off, what you said so far is finished and kept.</td></tr>
+    <tr><td>Stop recording after silence</td><td>30 seconds</td><td>Don’t stop (up to 10 min), 5, 10, 20, 30 or 60 seconds. Recording stops after this long without speech (the note isn’t finished; what you said is kept). This keeps it from picking up sounds around you after you put your phone in your pocket. If a TV or people are talking nearby, it hears that as speech and doesn’t stop (it then stops at 10 minutes).</td></tr>
+    <tr><td>Keep where I spoke</td><td>On</td><td>Off: no location is taken and location permission isn’t requested. Notes show “location off”.</td></tr>
+    <tr><td>Copy earlier notes to a newly connected spreadsheet</td><td>Off</td><td>On: copies all notes on your iPhone to a newly connected sheet.</td></tr>
+    <tr><td>Quick phrase to add at the start of every recording</td><td>None</td><td>Adds the chosen quick phrase as the first line of each new note.</td></tr>
+    <tr><td>Photo size</td><td>Shrink (long side 2000px)</td><td>Original size: keeps photos at the size taken (several MB to 10 MB each; uses space on your iPhone and in Drive). HEIC photos still become JPEG at the same size. Applies to photos you add from then on.</td></tr>
+    <tr><td>How times are shown (time zone)</td><td>Match iPhone</td><td>As spoken: shows the local time where you spoke (spoken at 10:00 in Paris shows 10:00 even after you return). Fixed time zone: always shows times in the time zone you choose.</td></tr>
+    <tr><td>Save to</td><td>App only</td><td>“App and spreadsheet” connects Google and copies your notes.</td></tr>
+  </table>
+
+  <h2 id="data">11. Where your data is kept</h2>
+  <ul>
+    <li>Notes are kept on your iPhone (in this app’s storage). Added photos are kept in the same place (not in the Photos app). They’re included in your iPhone backups (iCloud or a computer).</li>
+    <li>We don’t run a server and don’t receive your words, times or places. There are no ads and no usage analytics.</li>
+    <li>Things leave your iPhone only when you choose: copies to your own Google Drive (the sheet and photos) / summarize and fix (to the AI provider, with your key) / 🗺 Open in Maps (the place, to the Maps app) / 📤 Share (text and photos, to the app you choose; without the time and place, and with photo capture data removed).</li>
+    <li>Your speech is turned into text by iOS speech recognition. Depending on the device and language, audio may be processed on Apple’s servers. Place names are looked up with Apple’s place name service.</li>
+    <li>For details, see the <a href="privacy.html">Privacy Policy</a>.</li>
+  </ul>
+
+  <h2 id="trouble">12. Troubleshooting</h2>
+  <h3>It doesn’t record, or nothing turns into text</h3>
+  <ul>
+    <li>Check that the microphone and speech recognition are allowed in your iPhone’s Settings → “Voiceline”.</li>
+    <li>If you see “Speech recognition isn’t available”, check in your iPhone’s Settings that Siri and dictation (the keyboard’s “Enable Dictation”) are on, and that you’re online.</li>
+    <li>The language it listens in follows the language of the app (<a href="#lang">Language of the app and of listening</a>). If you speak a language other than your iPhone’s first preferred language, it hears it as that language and the text won’t come out right. Put the language you speak first in “Preferred Languages”, or, to speak Japanese, set this app’s language to “Japanese” in Settings.</li>
+    <li>Where the signal is weak, text may appear late.</li>
+  </ul>
+  <h3>No place, or numbers instead of a place name</h3>
+  <ul>
+    <li>“location off”: “Keep where I spoke” in Advanced settings is off, or there’s no location permission (your iPhone’s Settings → “Voiceline” → “Location” → “While Using the App”).</li>
+    <li>Numbers like “35.6580, 139.6994”: the place name couldn’t be looked up (no signal, etc.). When you’re back online, the name is filled in automatically.</li>
+  </ul>
+  <h3>Notes don’t reach the spreadsheet</h3>
+  <ul>
+    <li>The “📗 Copy to a spreadsheet” panel shows why they can’t be sent. If “🔑 Sign in to Google again” appears, tap it.</li>
+    <li>When you’re offline, they’re sent automatically once you’re back. The top of the list shows “📗 N notes not yet sent to the sheet” with the reason. “📗 Send now” works too.</li>
+    <li>By default, notes from before you connected aren’t copied (<a href="#sheet-past">Earlier notes</a>).</li>
+    <li>If you deleted the sheet, make a new one with “🔁 Change destination” → “＋ Create new”.</li>
+  </ul>
+  <h3>Can’t take or choose photos, or photos don’t reach Drive</h3>
+  <ul>
+    <li>“No camera permission”: turn on Settings → “Voiceline” → “Camera” on your iPhone.</li>
+    <li>“No photo access”: in Settings → “Voiceline” → “Photos”, choose “Full Access” or “Limited Access”.</li>
+    <li>Not in Drive: photos are sent only when “📗 Copy to a spreadsheet” is connected through Google. When offline, the row in the list shows “not sent to Drive N”, and they’re sent once you’re online. Reasons they can’t be sent appear in the “📗 Copy to a spreadsheet” panel.</li>
+    <li>By default, photos of notes from before you connected aren’t sent (same as the sheet; <a href="#sheet-past">Earlier notes</a>).</li>
+  </ul>
+  <h3>An app doesn’t appear in the share sheet, or photos aren’t attached</h3>
+  <ul>
+    <li>Scroll the row of apps in the share sheet all the way to the right and tap “More” to add apps.</li>
+    <li>Apps that accept only photos (Instagram, etc.) may not appear for a note without photos.</li>
+    <li>If photos aren’t attached, check whether the message says “N unreadable photos were not shared” (the photos can no longer be found on the iPhone).</li>
+  </ul>
+  <h3>Changing iPhones or deleting the app</h3>
+  <ul>
+    <li>Restore your new iPhone from a backup of the old one, and your notes come back too.</li>
+    <li>Deleting the app deletes the notes and photos on your iPhone. The spreadsheet copy and the photos in Google Drive stay in Drive (there’s no way to bring them back from the sheet or Drive into the app).</li>
+  </ul>
+  <h3>Recording stopped while I was talking</h3>
+  <p>After 30 seconds without speech, recording stops (you’ll see “Stopped recording after 30s of silence”). What you said is kept, so tap “🎤 Keep talking” to go on. If it often stops while you think, set “Stop recording after silence” in Advanced settings to 60 seconds or “Don’t stop”.</p>
+  <h3>Can’t record long</h3>
+  <p>If you see that this iPhone can’t transcribe on the device, long recording isn’t available on that iPhone for your language (normal recording works for up to 10 minutes). Also check in your iPhone’s Settings → “General” → “Keyboard” that the keyboard for the language you speak is added and “Enable Dictation” is on.</p>
+  <h3>Can’t save with Siri, or Siri doesn’t understand</h3>
+  <ul>
+    <li>It works on iPhones with iOS 17 or later.</li>
+    <li>Say “Save to Voiceline” clearly, with the app name.</li>
+    <li>If Siri says “Can’t save yet”, unlock your iPhone once and say it again.</li>
+    <li>Saved notes go into the list only when you open Voiceline.</li>
+  </ul>
+  <h3>I don’t want it to record when I open it</h3>
+  <p>Turn off “Start recording when opened” in Advanced settings.</p>
+  <h3>If nothing helps (🩺 Diagnostics)</h3>
+  <p>Open “🩺 Diagnostics” at the bottom of “⚙ Settings”, tap “Copy diagnostics”, and paste it into an email to us. It shows what’s going on (it contains no text, places or email addresses; only counts such as numbers of notes and characters, and the names of events). If “⚙ Settings” in the bottom bar has a ⚠, something has gone wrong inside the app.</p>
+
+  <h2 id="for-ai">13. For AI assistants (reading this page to answer)</h2>
+  <ul>
+    <li>This page is the complete guide to the iPhone app “Voice Timeline” (its App Store name; “Voiceline” on the home screen). When answering, use the button and setting names exactly as written on this page (“✅ Done”, “⚙ Settings” → “More settings”, and so on). On a Japanese iPhone, the app is in Japanese: the Japanese guide is at <a href="../help.html" lang="ja">https://yutsutke.github.io/voicetimeline/help.html</a>.</li>
+    <li>“Save with Siri” is only in the iPhone app, and “⏱ Record long” is only in the app (not in a browser).</li>
+    <li>Don’t describe features that aren’t on this page. Not available now: an Android version, keeping the recorded audio, storage on our servers, posting directly from the app (“📤 Share” only opens the iPhone’s share sheet; the user chooses where to send and sends or posts it), bringing edits in the sheet back into the app, and a language setting inside the app (the language follows the iPhone; <a href="#lang">Language of the app and of listening</a>).</li>
+    <li>If you can read the user’s spreadsheet, read the “Background for AI” tab (if any) and the “About” tab first. Count words like “tomorrow” from the note’s “Spoken at” date.</li>
+    <li>For anything you can’t answer from this page, point the user to the contact address (anohiapp@gmail.com).</li>
+  </ul>
+
+  <h2 id="contact">14. Contact</h2>
+  <p>Voice Timeline · Email: <a href="mailto:anohiapp@gmail.com">anohiapp@gmail.com</a></p>
+</main>
+</body>
+</html>

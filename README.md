@@ -4,6 +4,7 @@ iPhone アプリ「ボイスタイムライン（ボイライン）」のホー�
 
 - ホーム: `index.html` → https://yutsutke.github.io/voicetimeline/
 - プライバシーポリシー: `privacy.html` → https://yutsutke.github.io/voicetimeline/privacy.html
+- 英語（English）: `en/`（ホーム・使い方・プライバシーポリシー・llms.txt）→ https://yutsutke.github.io/voicetimeline/en/
 
 ページの元はアプリのリポジトリ（非公開）の `site/` にあります。直す時はそちらを直して、ここへ写します。
 

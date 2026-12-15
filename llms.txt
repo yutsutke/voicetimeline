@@ -1,27 +1,30 @@
 # ボイスタイムライン（ボイライン）
 
-> iPhone アプリ「ボイスタイムライン」（ホーム画面の名前は「ボイライン」）の、AI 向けの目次です。利用者が自分の AI に読ませるための声のメモ（AI を使わなくても声のメモとして使える）。開いたらすぐ録音し、話した言葉を、話した時刻と場所（地名）と一緒に時間順に残す。写真（その場で撮る・写真アプリから選ぶ）も付けられる。📤 送るで、文字と写真をメッセージ・X・Claude などのアプリへ渡せる（送り先と送信は利用者が選ぶ）。料金は無料（広告・アプリ内課金なし）。iPhone 用・日本語だけ。運営者はサーバーを持たず、データは iPhone の中と、利用者が選んだ時だけ利用者自身の Google スプレッドシートに置かれます。利用者に使い方を聞かれたら、下の「使い方」を読んで、ボタンや設定の名前をそのページの書き方のまま伝えてください。ページに無い機能を、あるように言わないでください。
+> iPhone アプリ「ボイスタイムライン」（ホーム画面の名前は「ボイライン」）の、AI 向けの目次です。利用者が自分の AI に読ませるための声のメモ（AI を使わなくても声のメモとして使える）。開いたらすぐ録音し、話した言葉を、話した時刻と場所（地名）と一緒に時間順に残す。写真（その場で撮る・写真アプリから選ぶ）も付けられる。📤 送るで、文字と写真をメッセージ・X・Claude などのアプリへ渡せる（送り先と送信は利用者が選ぶ）。料金は無料（広告・アプリ内課金なし）。iPhone 用。画面は日本語と英語（iPhone の言語が日本語なら日本語・それ以外は英語で、その iPhone の言語で聞き取る）。運営者はサーバーを持たず、データは iPhone の中と、利用者が選んだ時だけ利用者自身の Google スプレッドシートに置かれます。利用者に使い方を聞かれたら、下の「使い方」を読んで、ボタンや設定の名前をそのページの書き方のまま伝えてください。ページに無い機能を、あるように言わないでください。英語の目次は https://yutsutke.github.io/voicetimeline/en/llms.txt 。
 
 ## 使い方
 
-- [使い方（全部）](https://yutsutke.github.io/voicetimeline/help.html): はじめての方へ・録る・写真を付ける・送る・リスト・地図・定型文・スプレッドシートに写す・AI に読んでもらう・要約と修正（声で直す）・辞書・詳細設定・データの置き場所・困った時
+- [使い方（全部）](https://yutsutke.github.io/voicetimeline/help.html): はじめての方へ・Siri に話して残す・画面と聞き取りの言語・録る・長く録る・写真を付ける・送る・リスト・地図・定型文・スプレッドシートに写す・AI に読んでもらう・要約と修正（声で直す）・辞書・詳細設定・データの置き場所・困った時
 - [はじめての方へ](https://yutsutke.github.io/voicetimeline/help.html#start): 開いたら話す →「✅ 確定」→ リストと地図で見る
 - [一押しで話す](https://yutsutke.github.io/voicetimeline/help.html#quick): アクションボタン（「ショートカットを選択」→「アプリを開く」）・ロック画面・コントロールセンター・背面タップにボイラインを割り当てる（開いたら、もう録っている）
+- [Siri に話して残す](https://yutsutke.github.io/voicetimeline/help.html#siri): 「Hey Siri、ボイラインに残して」→「何を残しますか？」→ 話す（ロックしたまま・iOS 17 以降・アプリの画面は開かない）・次にアプリを開いた時にリストへ（話した時刻のまま・場所は残らない）・スプレッドシートへもその時に送る
+- [画面と聞き取りの言語](https://yutsutke.github.io/voicetimeline/help.html#lang): iPhone の言語が日本語なら日本語・それ以外は英語の画面で、その iPhone の言語で聞き取る・英語の名前は「Voiceline」（Siri は「Save to Voiceline」）・iPhone が英語で日本語を話したい時は「設定」でこのアプリの言語を日本語に（アプリの中に言語の設定は無い）
 - [録る](https://yutsutke.github.io/voicetimeline/help.html#record): 話す・話し終わる・続きを話す・確定・捨てる・画面が消えても録り続ける・黙っていたら止める・10分の上限
-- [写真を付ける](https://yutsutke.github.io/voicetimeline/help.html#photo): 📷 撮る・🖼 写真を選ぶ（スクリーンショットも）・1つに10枚まで・写真だけでも残せる・写真の大きさ（はじめは長い辺 2000px に縮める）・Google につないでいればドライブの「ボイスタイムライン 写真」へ送り、表にリンク
+- [長く録る](https://yutsutke.github.io/voicetimeline/help.html#record-long): 録っている間の「⏱ 長く録る」→ その録音だけ最長1時間半・黙ったまま10分で止まる・10分ごとに1つのつぶやきに分けて残す・文字にするのは端末の中だけ（できない機種では使えない）・途中で終わっても次に開いた時に残す
+- [写真を付ける](https://yutsutke.github.io/voicetimeline/help.html#photo): 📷 撮る・🖼 写真を選ぶ（スクリーンショットも）・1つに10枚まで・写真だけでも残せる・写真の大きさ（はじめは長い辺 2000px に縮める・写真アプリの HEIC は JPEG に描き直す・撮った場所などの記録は付ける時に外す）・Google につないでいればドライブの「ボイスタイムライン 写真」へ送り、表にリンク
 - [送る](https://yutsutke.github.io/voicetimeline/help.html#share): 📤 送る（録る画面＝残してから・リスト）→ iPhone の共有の画面で送り先を選ぶ（メッセージ・LINE・X・Instagram・Claude など）・送信と投稿は利用者・本文と写真だけ（日時と場所は付けない）・写真の撮った時の記録（緯度経度など）は外して渡す・アプリが自動で投稿することは無い
-- [リスト](https://yutsutke.github.io/voicetimeline/help.html#list): さがす・期間・直す・送る・ピン止め・ハイライト・マップで開く・消す・スプレッドシートへ送れたかの印（📗 送った／📗 送れていない）・📷 写真の枚数（ドライブへ送る前・読めない）
+- [リスト](https://yutsutke.github.io/voicetimeline/help.html#list): さがす・📗 表を開く（つないでいるスプレッドシートへ）・期間・直す・送る・ピン止め・ハイライト・マップで開く・消す・スプレッドシートへ送れたかの印（📗 送った／📗 送れていない）・📷 写真の枚数（ドライブへ送る前・読めない）
 - [定型文](https://yutsutke.github.io/voicetimeline/help.html#phrases): ボタンで本文に足す・録音を始めるたびに先頭に付ける
-- [スプレッドシートに写す](https://yutsutke.github.io/voicetimeline/help.html#sheet): Google につなぐ・それまでの分・送り先を変える・表の中身
+- [スプレッドシートに写す](https://yutsutke.github.io/voicetimeline/help.html#sheet): Google につなぐ・表を開く・それまでの分・送り先を変える・表の中身
 - [AI に読んでもらう](https://yutsutke.github.io/voicetimeline/help.html#ai-read): 頼み方の例・AI への前提
 - [要約・修正](https://yutsutke.github.io/voicetimeline/help.html#ai-edit): 自分の AI のキー・🗣 修正（声で直し方を言う・色つきで見せる・これでいい／元に戻す／もう一度修正・「整えて」・聞き取った指示を文字で直してやり直す）・↩ 戻す
 - [詳細設定](https://yutsutke.github.io/voicetimeline/help.html#settings): 全部の設定と、はじめの値
-- [困った時](https://yutsutke.github.io/voicetimeline/help.html#trouble): 録れない・場所が出ない・写らない・写真・送り先にアプリが出ない・機種変更・診断
+- [困った時](https://yutsutke.github.io/voicetimeline/help.html#trouble): 録れない・長く録れない・Siri で残せない・場所が出ない・写らない・写真・送り先にアプリが出ない・機種変更・診断
 - [AI の方へ](https://yutsutke.github.io/voicetimeline/help.html#for-ai): このページを読んで答える AI へのお願い
 
 ## 方針
 
-- [プライバシーポリシー](https://yutsutke.github.io/voicetimeline/privacy.html): 端末の中に置くもの・カメラと写真・送る（本文と写真だけ・写真の記録は外す）・Google との連携（drive.file だけ・写真はドライブの専用フォルダ）・AI（自分のキー）・運営者が受け取るもの（無い）
+- [プライバシーポリシー](https://yutsutke.github.io/voicetimeline/privacy.html): 端末の中に置くもの（Siri で残した文字は開くまでの一時保存）・長く録る（端末の中だけで文字に）・Siri に話して残す（Siri が文字にして文字だけ渡す・場所なし）・カメラと写真・送る（本文と写真だけ・写真の記録は外す）・Google との連携（drive.file だけ・写真はドライブの専用フォルダ）・AI（自分のキー）・運営者が受け取るもの（無い）
 
 ## お問い合わせ
 

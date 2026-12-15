@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voice Timeline</title>
+<meta name="description" content="Voice notes for your AI to read. It’s recording as soon as you open it. What you say lines up on a timeline with when and where you said it. An iPhone app. Free, no ads.">
+<link rel="alternate" type="text/plain" href="llms.txt" title="Index for AI">
+<link rel="alternate" hreflang="ja" href="https://yutsutke.github.io/voicetimeline/">
+<link rel="alternate" hreflang="en" href="https://yutsutke.github.io/voicetimeline/en/">
+<style>
+  :root { --bg: #fbfaf7; --surface: #ffffff; --ink: #1d1c1a; --sub: #6b675f; --line: #e4e0d8; --accent: #2f6f62; --hl: #fff4bf; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #151514; --surface: #1f1e1c; --ink: #ecebe7; --sub: #a29e95; --line: #34322e; --accent: #5fb3a1; --hl: #3a3417; }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--ink); }
+  body { font-family: -apple-system, BlinkMacSystemFont, system-ui, sans-serif; line-height: 1.8; padding: 32px 16px 64px; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 30px; margin: 0; letter-spacing: .02em; }
+  .catch { color: var(--sub); margin: 4px 0 24px; }
+  h2 { font-size: 18px; margin: 32px 0 8px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; margin: 10px 0; }
+  .card strong { color: var(--accent); }
+  .ask { background: var(--surface); border-left: 3px solid var(--accent); border-radius: 0 8px 8px 0; padding: 8px 12px; margin: 8px 0; }
+  .ask b { display: block; font-size: 14px; color: var(--sub); font-weight: 600; }
+  ol { padding-left: 1.4em; }
+  .mark { background: var(--hl); padding: 0 .2em; border-radius: 3px; }
+  a { color: var(--accent); }
+  .nb { display: inline-block; }
+  .facts { margin: 18px 0 0; padding: 12px 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
+  .facts dt { font-weight: 600; color: var(--accent); }
+  .facts dd { margin: 0 0 8px; }
+  .facts dd:last-child { margin-bottom: 0; }
+  @media (min-width: 480px) {
+    .facts { display: grid; grid-template-columns: auto 1fr; gap: 6px 14px; }
+    .facts dt { white-space: nowrap; }
+    .facts dd { margin: 0; }
+  }
+  footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--sub); font-size: 14px; }
+  p, li { overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main>
+  <p class="catch" style="margin:0 0 8px"><a href="../" hreflang="ja" lang="ja">日本語</a></p>
+  <h1>Voice Timeline</h1>
+  <p class="catch"><span class="nb">Voice notes</span> <span class="nb">for your AI to read</span></p>
+
+  <p>It’s recording as soon as you open it. What you say lines up in time order, together with <span class="mark">when you said it</span> and <span class="mark">where you said it</span>. Copy your notes to your own Google spreadsheet, and you can ask an AI like Claude to “sum up yesterday” or show you “a year ago today”.</p>
+
+  <dl class="facts">
+    <dt>For</dt><dd>People who want to say their thoughts and plans out loud, keep them, and read them back later with an AI. Without an AI, it works as a plain voice notes app.</dd>
+    <dt>Price</dt><dd>Free. No ads and no in-app purchases (for iPhone; in English and Japanese). On the home screen it’s called “Voiceline”.</dd>
+    <dt>Get it</dt><dd><a href="https://apps.apple.com/app/id6841757828" rel="noopener">Download on the App Store</a></dd>
+  </dl>
+
+  <h2>What it does</h2>
+  <div class="card"><strong>🎤 Records the moment you open it</strong><br>Open the app and it’s already listening. It doesn’t stop while you keep talking, and it keeps recording if the screen turns off mid-sentence. It stops after 30 seconds of silence (both can be changed in settings). You can edit the text right away. It listens in your iPhone’s language.</div>
+  <div class="card"><strong>📜 Timeline</strong><br>What you said, then and there. Notes line up in the order you spoke. Search, filter by period, 📌 pin and 🖍 highlight.</div>
+  <div class="card"><strong>🗺 Map</strong><br>See where you said things on the iPhone’s map (you can also choose not to keep places).</div>
+  <div class="card"><strong>📗 To your own Google spreadsheet</strong><br>Connect Google, and a spreadsheet is created in your own Google Drive where your notes build up. AIs like Claude can read that spreadsheet. The app can only touch files it created.</div>
+  <div class="card"><strong>📤 Share</strong><br>Send what you said and your photos to Messages, WhatsApp, X, Claude and more. It just opens the iPhone’s share sheet; you choose where it goes and send it yourself. The time and place aren’t included, and capture data such as where a photo was taken is removed.</div>
+  <div class="card"><strong>📖 Dictionary</strong><br>Register names that get misheard or phrases you use often, and they’re replaced with your spelling after you speak. The dictionary stays on your iPhone.</div>
+  <div class="card"><strong>📝 Summarize · 🗣 Fix</strong><br>With your own AI key (Anthropic, Gemini or OpenRouter), only when you tap. With 🗣 Fix, say how to fix it, like “change tomorrow to the day after tomorrow”, and it fixes the whole text and colors what changed. You can edit the heard instruction as text and send it again.</div>
+  <div class="card"><strong>🎙 Save with Siri</strong><br>Say “Hey Siri, Save to Voiceline” without unlocking your iPhone, and it goes into your list the next time you open the app.</div>
+
+  <h2>Read with Claude</h2>
+  <p>If you’re connected to Google, Claude can read the notes you’ve collected.</p>
+  <ol>
+    <li>In Claude (the app or claude.ai), connect <strong>Google Drive</strong> under Settings → Connectors (only once).</li>
+    <li>Ask Claude. In the app, “📗 Copy to a spreadsheet” → “🤖 Read with Claude” has ready-to-use requests you can copy with 📋.</li>
+  </ol>
+  <p>Start your request with “First read the ‘About’ tab of the ‘Voice Timeline’ spreadsheet in my Google Drive,” (so Claude knows how to read the sheet before answering). Then, for example:</p>
+  <div class="ask"><b>Sum up yesterday</b>Briefly summarize yesterday’s notes in the “Notes” tab, in time order.</div>
+  <div class="ask"><b>Pick out to-dos</b>From this week’s notes, pick out to-dos, appointments and things to buy. Add the date where you can tell it.</div>
+  <div class="ask"><b>A year ago today</b>Tell me where I was and what I said in my notes from three days either side of exactly one year ago today.</div>
+  <div class="ask"><b>By place</b>Group this month’s notes by place name and summarize what I was thinking about in each place.</div>
+  <div class="ask"><b>How my thinking changed</b>List my notes about “(your word here)” from oldest to newest and tell me how my thinking changed.</div>
+  <p>Claude reads only the copy in your Google Drive. The developer isn’t involved.</p>
+
+  <h2>How to use</h2>
+  <p>Every feature and answers to common problems are on the <a href="help.html">How to use page</a>. Ask your own AI (Claude, etc.) “Read https://yutsutke.github.io/voicetimeline/en/help.html and tell me how to use Voice Timeline”, and it will read the page to answer.</p>
+
+  <h2>Your words are yours</h2>
+  <p>We run no server and don’t receive your words, times or places. For details, see the <a href="privacy.html">Privacy Policy</a>.</p>
+
+  <h2>Support</h2>
+  <p>For questions or problems, please email: <a href="mailto:anohiapp@gmail.com">anohiapp@gmail.com</a></p>
+
+  <footer>
+    <a href="help.html">How to use</a> · <a href="privacy.html">Privacy Policy</a> · <a href="mailto:anohiapp@gmail.com">Contact</a> · <a href="../" hreflang="ja" lang="ja">日本語</a><br>
+    © 2026 Voice Timeline
+  </footer>
+</main>
+</body>
+</html>

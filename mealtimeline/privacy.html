@@ -28,7 +28,7 @@
 <main>
   <p class="sub"><a href="./">ミールタイムライン</a> ・ <a href="help.html">使い方</a></p>
   <h1>プライバシーポリシー</h1>
-  <p class="sub">2026年12月8日 制定・2026年12月17日 改定（食事の予定と ⭐ 定番を表にも写す）</p>
+  <p class="sub">2026年12月8日 制定・2026年12月22日 改定（🔄 ほかの端末と合わせる・AI に読んでもらう順番待ちを端末に残す・自動でもう1回だけ送る時・栄養の目安を頼む時に前に直した量を添える・表の「食事の日ごと」シート・「自分の AI に相談する」のコピー）</p>
 
   <div class="box">
     <p><strong>要点</strong>: ミールタイムライン（以下「このアプリ」）の運営者は、サーバーを持たず、利用者の情報を受け取りません。食事の写真・食べた時刻・場所・言葉は、まず利用者のスマートフォン（iPhone・Android）の中に保存されます。外に出るのは、利用者が自分で選んだ時だけです（自分の Google ドライブとスプレッドシートへの写し・自分の AI のキーで頼む読み取りなど）。</p>
@@ -41,6 +41,7 @@
     <li><strong>食事の予定</strong>: 📅 カレンダーで書いた「その日のその区分に何を食べるつもりか」の文。AI には送りません。Google の表につないでいる時は、表の「食事の予定」シートにも写します（今ある予定と、書き直す前の予定の文をまるごと書き直す＝消した予定は表からも消えます）。消した予定の文は、端末からも消します。</li>
     <li><strong>⭐ 定番</strong>: 利用者が名前を付けて残した、よく食べる物の食品と量（成分表の食品番号と g）。AI には送りません。Google の表につないでいる時は、表の「定番」シートにも写します（名前・食品と量・成分表で計算した目安・上書きする前の量）。定番を使った食事の目安は、ほかの目安と同じく表の「食事の栄養（目安）」シートに入ります。</li>
     <li><strong>「別の食事」と答えた組</strong>: 「🤔 同じ食事ですか？」に「いいえ」と答えた2件の食事の組（二度と聞かないため・食事の id だけ）。写真の見比べはこの端末の中だけで行い、どこにも送りません。</li>
+    <li><strong>AI に読んでもらう順番待ち</strong>: AI のキーを使う時の、まだ読んでいない食事の id と、読んでもらえなかった理由。アプリを閉じても続きから頼むためのもので、どこにも送りません。</li>
     <li><strong>設定</strong>: 詳細設定の値（栄養の目安で選んだ性別・年齢の区分・身体活動レベルを含みます。これは AI にも表にも送りません）、AI 設定（利用者が入れた AI 事業者の API キーを含む）、つないでいるスプレッドシートの情報、絞っている期間、カレンダーの並べ方（1日・3日・1週間）。</li>
   </ul>
   <p>これらは利用者のスマートフォンの中（このアプリだけの保存領域。iPhone ではキーチェーンも）にだけ置かれ、運営者には送られません。端末のバックアップ（iPhone の iCloud・パソコン、Android の Google のバックアップ）に含まれることがあります。このアプリを削除すると、端末の中のデータも消えます。</p>
@@ -59,21 +60,23 @@
   <p>「📗 Google につなぐ」を押すと、利用者の Google アカウントでログインし、利用者の Google ドライブのスプレッドシートに、食事の写しを書き込みます。</p>
   <ul>
     <li>書く先: 姉妹アプリ「ボイスタイムライン」が作ったスプレッドシートがあれば、その中に「食事」「食事の説明」「食事の消した印（隠したシート）」のシートを足して書きます（ボイスタイムラインのシートには触れません）。無ければ、スプレッドシート「ミールタイムライン」を作ります。</li>
-    <li>書くもの: 食べた日時・区分・内容・利用者の言葉・直し待ちの直し方・写真へのリンク・地名・緯度・経度・識別子・撮った時刻・直した時刻・更新した時刻。栄養の目安をオンにした時は「食事の栄養（目安）」シートに、食事ごとの目安（エネルギーなど）と食品と量（成分表の食品番号）も書きます（性別・年齢などの区分は書きません）。食事の予定は「食事の予定」シートに、⭐ 定番は「定番」シートに、今あるものをまるごと書きます（予定も定番も無ければシートを作りません）。</li>
+    <li>書くもの: 食べた日時・区分・内容・利用者の言葉・直し待ちの直し方・写真へのリンク・地名・緯度・経度・識別子・撮った時刻・直した時刻・更新した時刻。栄養の目安をオンにした時は「食事の栄養（目安）」シートに、食事ごとの目安（エネルギーなど）と食品と量（成分表の食品番号）も書きます（性別・年齢などの区分は書きません）。「食事の日ごと」シートには、1日ごとの目安の合計・食事の数・記録が無い区分・食べなかった区分などを書きます。食事の予定は「食事の予定」シートに、⭐ 定番は「定番」シートに、今あるものをまるごと書きます（予定も定番も無ければシートを作りません）。</li>
     <li>写真: アプリが描き直した JPEG（撮った場所などの記録の無いもの）だけを、利用者の Google ドライブのフォルダ「ミールタイムライン 写真」に送ります（詳細設定の「写真もドライブへ送る」でオフにできます）。共有の設定は変えません＝利用者のほかに見られる人は増えません。描き直せなかった写真は送りません。</li>
     <li>読むもの: 同じ「食事」シートの「AI の読み」「AI が書いた日時」の列だけを読み、アプリの中の食事に「AI の読み」として戻します。その列は、利用者が自分の AI（Claude など）に頼んで書いてもらうものです。</li>
     <li>求める権限は drive.file（このアプリが作った・開いたファイルだけを扱う権限）だけです。利用者のほかのファイルを読むことはありません。</li>
     <li>書き込みはスマートフォンから Google へ直接行います。運営者のサーバーは通りません。ログインを続けるための情報は、iPhone ではキーチェーンにだけ保存します。Android では Google Play 開発者サービスが持ち、このアプリは保存しません。</li>
     <li>アプリで消した食事は、スプレッドシートからも行ごと消します（消したことを覚えておくために、識別子と消した時刻だけを隠したシートに残します）。その写真も、ドライブから消します。</li>
+    <li>🔄 ほかの端末と合わせる（使う人だけ）: 利用者が「🔄 ほかの端末と合わせる」で始めた時だけ、利用者の Google ドライブのフォルダ「ミールタイムライン 同期」に、その端末の食事の今の姿（1 と同じ項目＝写真へのリンク・場所・言葉・AI の読み・直しなど）を食べた月ごとのファイルにして置き、同じアカウントでつないだほかの端末のファイルを読んで、その端末に取り込みます。写真は、ほかの端末がドライブの「ミールタイムライン 写真」から取り寄せます。消した食事は、識別子と消した時刻だけを残し、言葉・場所・写真へのリンクはファイルから消します。共有の設定は変えません。合わせるのをやめても、ファイルは利用者のドライブに残り、利用者がいつでも削除できます。</li>
     <li>つなぐのをやめる時は、アプリの「写すのをやめる」を押すか、Google アカウントの「サードパーティ製のアプリとサービス」からこのアプリを外してください。スプレッドシートと写真は利用者のドライブにあり、利用者がいつでも削除できます。</li>
   </ul>
   <p>ミールタイムラインが Google API から受け取った情報の使用および他のアプリへの転送は、Google API サービスのユーザーデータに関するポリシー（限定使用の要件を含む）に準拠します。Google から受け取った情報を、広告に使ったり、人が読んだり、第三者に渡したりすることはありません。</p>
   <p>Claude などの AI が、利用者が自分でつないだ Google ドライブ・スプレッドシートのコネクタを通して、この表と写真を読み、「AI の読み」の列に書くことがあります。これは利用者と、その AI のサービスとの間のことで、運営者は関わりません。</p>
 
   <h2 id="ai">6. AI のキー（使う人だけ）</h2>
-  <p>利用者が自分の AI 事業者（Anthropic・Google（Gemini）・OpenRouter）の API キーを入れた時だけ、食事の写真（アプリが描き直した JPEG・その食事の写真の全部＝3枚まで）・利用者の言葉・区分・食べた日時を、利用者自身のキーでその事業者へ直接送り、何を食べたかを読んでもらいます。はじめの設定では撮ってすぐ送ります（詳細設定の「AI のキーで読んでもらう時」で「押した時だけ」にできます）。「🗣 声で直す」を使った時は、今の内容と言った直し方も送ります。<strong>場所（緯度経度・地名）は送りません。</strong>運営者のサーバーは通りません。送ったものの扱いは、それぞれの事業者のプライバシーポリシーに従います。</p>
+  <p>利用者が自分の AI 事業者（Anthropic・Google（Gemini）・OpenRouter）の API キーを入れた時だけ、食事の写真（アプリが描き直した JPEG・その食事の写真の全部＝3枚まで）・利用者の言葉・区分・食べた日時を、利用者自身のキーでその事業者へ直接送り、何を食べたかを読んでもらいます。はじめの設定では撮ってすぐ送ります（詳細設定の「AI のキーで読んでもらう時」で「押した時だけ」にできます）。電波が無い時や、返事が来る前にアプリを閉じた時は、つながった時・次に開いた時に自動でもう1回だけ送ります。「🗣 声で直す」を使った時は、今の内容と言った直し方も送ります。<strong>場所（緯度経度・地名）は送りません。</strong>運営者のサーバーは通りません。送ったものの扱いは、それぞれの事業者のプライバシーポリシーに従います。</p>
 
-  <p>詳細設定の「栄養の目安を出す」をオンにした時は、AI が読んだ後に続けて（か「🥗 目安を出す」を押した時に）、同じ写真・利用者の言葉・内容・区分・食べた日時を同じ事業者へ送り、食べた食品と量を見積もってもらいます。ここでも場所は送りません。性別・年齢などの区分も送りません。</p>
+  <p>詳細設定の「栄養の目安を出す」をオンにした時は、AI が読む時に一緒に（か、読んだ後に続けて・「🥗 目安を出す」を押した時に）、同じ写真・利用者の言葉・内容・区分・食べた日時を同じ事業者へ送り、食べた食品と量を見積もってもらいます。利用者が前に食品の量を直したことがある時は、その食品の名前と量（g・直す前の AI の見積もりも。食品 8 つまで・半年以内の分）も、量の手がかりとして添えます。ここでも場所は送りません。性別・年齢などの区分も送りません。</p>
+  <p>カレンダーの「自分の AI に相談する」は、選んだ期間の記録（日付・区分・食べた時刻・何を食べたか・栄養の目安・記録の抜け・つないでいる表の名前）を1つの文にして、スマートフォンのクリップボードにコピーするだけです。アプリからはどこにも送りません。貼る先は利用者が決めます。場所・写真・性別・年齢の区分は入りません。</p>
 
   <h2 id="share">7. 送る（使う人だけ）</h2>
   <p>「📤 送る」を押した時だけ、その食事の内容（無ければ利用者の言葉）と写真を、端末の共有の画面へ渡します。どのアプリへ送るか、最後に送るか・投稿するかは利用者が選びます。このアプリが自分で投稿することはありません。<strong>食べた日時と場所は渡しません。</strong>写真は、撮った場所・日時・機種などの記録を外した写しを渡します（写真の向きだけは残します）。写しは端末の一時的な場所に置き、次に送る時と次にアプリを開いた時に消します。渡した後の扱いは、送り先のアプリに従います。</p>
@@ -95,7 +98,7 @@
 
   <h2 id="en">English summary</h2>
   <p>Meal Timeline (ミールタイムライン) has no server of its own and the developer does not receive any user data. Your meals (up to three photos of the same meal, time, time zone, location and place name, meal slot, your words, what you ate, AI readings and your corrections) are stored on your phone and may be included in your device backups. Photos are redrawn by the app as 2000 px JPEGs without embedded metadata (such as GPS location); photos that cannot be redrawn are kept as they are and are never uploaded. Speech recognition uses Apple's iOS speech recognition (on-device when supported) on iPhone, and the speech recognition service selected on the device (Google on most devices) on Android. Place names are looked up with Apple's geocoding service on iPhone and the device's geocoding service on Android. The map loads images for the area shown from Apple (iPhone) or OpenStreetMap (Android).</p>
-  <p>If you choose "Connect to Google", the app requests only the drive.file scope, writes copies of your meals to a spreadsheet in your own Google Drive (the Voice Timeline spreadsheet if you have one, otherwise a new one named "ミールタイムライン"), uploads the app-made JPEGs to a folder named "ミールタイムライン 写真" in your Drive, and reads back only the "AI reading" columns that your own AI writes. Meal Timeline's use and transfer of information received from Google APIs to any other app will adhere to the Google API Services User Data Policy, including the Limited Use requirements. If you enter your own AI API key, the photo, your words, the meal slot and time (never the location) are sent directly to the provider you chose. If you turn on "nutrition estimates", the same items plus the meal text are also sent to that provider to estimate the foods and amounts eaten; the app then calculates estimates from the Standard Tables of Food Composition in Japan (MEXT) and may show them next to the Dietary Reference Intakes for Japanese (2025, MHLW) for the sex/age group you choose, which stays on your device. These are estimates, not medical advice. If you tap "📤 Send", only the meal text and its photo (with metadata such as GPS location removed; never the time or place) are handed to the system share sheet, and you choose where to send them. The app contains no ads, analytics or tracking. Contact: anohiapp@gmail.com</p>
+  <p>If you choose "Connect to Google", the app requests only the drive.file scope, writes copies of your meals to a spreadsheet in your own Google Drive (the Voice Timeline spreadsheet if you have one, otherwise a new one named "ミールタイムライン"), uploads the app-made JPEGs to a folder named "ミールタイムライン 写真" in your Drive, and reads back only the "AI reading" columns that your own AI writes. If you turn on "🔄 Sync with your other devices", each of your devices also keeps the current state of its meals (by month eaten; deleted meals keep only their ID and deletion time) in a folder named "ミールタイムライン 同期" in your own Drive, and your other devices signed in with the same Google account read those files and download the photos from your Drive. Meal Timeline's use and transfer of information received from Google APIs to any other app will adhere to the Google API Services User Data Policy, including the Limited Use requirements. If you enter your own AI API key, the photo, your words, the meal slot and time (never the location) are sent directly to the provider you chose. If you turn on "nutrition estimates", the same items plus the meal text are also sent to that provider to estimate the foods and amounts eaten; the app then calculates estimates from the Standard Tables of Food Composition in Japan (MEXT) and may show them next to the Dietary Reference Intakes for Japanese (2025, MHLW) for the sex/age group you choose, which stays on your device. These are estimates, not medical advice. If you tap "📤 Send", only the meal text and its photo (with metadata such as GPS location removed; never the time or place) are handed to the system share sheet, and you choose where to send them. The app contains no ads, analytics or tracking. Contact: anohiapp@gmail.com</p>
 </main>
 </body>
 </html>

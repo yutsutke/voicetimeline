@@ -118,8 +118,24 @@
     <li><strong>✅ Done</strong>: keeps it as a note. You’ll see something like “Saved 14:32 · 📍 Shibuya”.</li>
     <li><strong>📤 Share</strong>: keeps it as a note, then opens a screen to send the text and photos to another app (Messages, WhatsApp, X, Claude, etc.) (<a href="#share">Share</a>).</li>
     <li><strong>✕ Discard</strong>: throws away what you’re writing. To avoid mistakes, tap it twice (the first tap shows “Tap again to discard”).</li>
+    <li>“✅ Done”, “📤 Share” and “✕ Discard” appear once there’s text or a photo (with nothing to keep, they would do nothing, so they stay hidden).</li>
   </ul>
   <p>You can edit the text in the box by hand. Words still being recognized appear in a lighter color. While recording, the box turns red and the bar next to “Listening” grows with your voice.</p>
+  <h3 id="record-plain">Show only your words, in large text</h3>
+  <p>For showing what you say to someone in front of you, such as a person who is deaf or hard of hearing. Turn on “Text-only screen (to show someone)” in “⚙ Settings” → “More settings” → “⚙ Advanced settings”, and the “🎤 Record” screen shows only your words, in large text.</p>
+  <ul>
+    <li>Choose Large, Medium or Small with “Text size on the text-only screen”, just below that setting (Large by default). The text gets smaller if you say more than fits, and scrolls if it still doesn’t fit.</li>
+    <li><strong>➡ Next</strong>: keeps the current text as a note, clears the screen and listens again.</li>
+    <li><strong>☰ Usual screen</strong>: brings the buttons back. Tap “🔎 Text only” at the top to return to text only.</li>
+    <li><strong>Tap the text</strong>: recording stops and you can edit it right there.</li>
+    <li><strong>🗣 Fix</strong>: correct it by voice, such as “change red to blue” (appears only when you’ve added <a href="#fix">your own AI key</a>).</li>
+    <li><strong>📝 Summarize</strong>: shortens what you said when it’s long (also needs an AI key). “↩ Undo” brings back the original.</li>
+    <li><strong>🌐 Translate</strong>: shows what you said in the other person’s language, in large text (only with an AI key). Choose the language below the translation and it’s translated again right away (your choice is remembered). Your original words appear in small text underneath. “↩ Original” goes back. Machine translation can be wrong.</li>
+    <li><strong>🔊 Read aloud</strong>: reads the text on the screen with your device’s voice, in the translated language if a translation is showing. Tap again to stop. If your device has no voice for that language, the app tells you.</li>
+    <li><strong>👂 Listen to them</strong>: a button below the translation. Tap it and let the other person talk: the app listens in their language and shows what they said in yours, in large text (with their own words in small text underneath). The screen asks them to speak in their language. Then tap “🎤 Reply” to keep the conversation going. If it was the wrong language, choose another one and it listens again. Once you’ve used translation, this button also appears on the empty screen so the other person can speak first. Which languages can be recognized depends on your device.</li>
+    <li><strong>🎤 Say it again</strong>: clears the current text and listens again. “↩ Undo” brings it back. If you say nothing, the earlier text is kept.</li>
+    <li>Notes go into the list as usual. Translations are kept too: open the note in the list and look under “Translations”. What the other person said is kept there too, marked 👂, and never mixed into your own text (neither is copied to the spreadsheet).</li>
+  </ul>
   <h3 id="record-background">Keeps recording when the screen turns off</h3>
   <p>If the screen turns off while you’re talking (auto-lock, the side button, switching to another app), it keeps recording. It stops only in these three cases:</p>
   <ul>
@@ -294,6 +310,8 @@
   <p>“⚙ Settings” → “More settings” → “⚙ Advanced settings”. You can use the app without touching them.</p>
   <table>
     <tr><th>Setting</th><th>Default</th><th>What changes</th></tr>
+    <tr><td>Text-only screen (to show someone)</td><td>Off</td><td>On: the Record screen shows only your words, in large text (<a href="#record-plain">Show only your words</a>).</td></tr>
+    <tr><td>Text size on the text-only screen</td><td>Large</td><td>Medium or Small. Appears only when the text-only screen is on. If you say more than fits, the text shrinks from the size you chose.</td></tr>
     <tr><td>Start recording when opened</td><td>On</td><td>Off: records only when you tap 🎤.</td></tr>
     <tr><td>Keep recording when the screen turns off</td><td>On</td><td>Off: when the screen turns off, what you said so far is finished and kept.</td></tr>
     <tr><td>Stop recording after silence</td><td>30 seconds</td><td>Don’t stop (up to 10 min), 5, 10, 20, 30 or 60 seconds. Recording stops after this long without speech (the note isn’t finished; what you said is kept). This keeps it from picking up sounds around you after you put your phone in your pocket. If a TV or people are talking nearby, it hears that as speech and doesn’t stop (it then stops at 10 minutes).</td></tr>

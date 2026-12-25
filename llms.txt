@@ -10,6 +10,7 @@
 - [Siri に話して残す](https://yutsutke.github.io/voicetimeline/help.html#siri): 「Hey Siri、ボイラインに残して」→「何を残しますか？」→ 話す（ロックしたまま・iOS 17 以降・アプリの画面は開かない）・次にアプリを開いた時にリストへ（話した時刻のまま・場所は残らない）・スプレッドシートへもその時に送る
 - [画面と聞き取りの言語](https://yutsutke.github.io/voicetimeline/help.html#lang): iPhone の言語が日本語なら日本語・それ以外は英語の画面で、その iPhone の言語で聞き取る・英語の名前は「Voiceline」（Siri は「Save to Voiceline」）・iPhone が英語で日本語を話したい時は「設定」でこのアプリの言語を日本語に（アプリの中に言語の設定は無い）
 - [録る](https://yutsutke.github.io/voicetimeline/help.html#record): 話す・話し終わる・続きを話す・確定・捨てる・画面が消えても録り続ける・黙っていたら止める・10分の上限
+- [文字だけを大きく見せる](https://yutsutke.github.io/voicetimeline/help.html#record-plain): 目の前の人に話した文字を見せる画面・詳細設定「文字だけの画面（相手に見せる）」でオン（はじめはオフ）・「➡ 次の言葉」で残して次を聞く・文字を押すとその場で直せる・「🗣 修正」で声で直す（AI のキーがある時）・「🎤 言い直す」で消して聞き直す・「🌐 翻訳」で相手の言葉に訳して見せる（AI のキーがある時）・「🔊 読み上げ」で端末の声で読む・「👂 相手の話を聞く」で相手の言葉を聞いて日本語に訳す（AI のキーがある時）・「☰ いつもの画面」で戻る
 - [長く録る](https://yutsutke.github.io/voicetimeline/help.html#record-long): 録っている間の「⏱ 長く録る」→ その録音だけ最長1時間半・黙ったまま10分で止まる・10分ごとに1つのつぶやきに分けて残す・文字にするのは端末の中だけ（できない機種では使えない）・途中で終わっても次に開いた時に残す
 - [写真を付ける](https://yutsutke.github.io/voicetimeline/help.html#photo): 📷 撮る・🖼 写真を選ぶ（スクリーンショットも）・1つに10枚まで・写真だけでも残せる・写真の大きさ（はじめは長い辺 2000px に縮める・写真アプリの HEIC は JPEG に描き直す・撮った場所などの記録は付ける時に外す）・Google につないでいればドライブの「ボイスタイムライン 写真」へ送り、表にリンク
 - [送る](https://yutsutke.github.io/voicetimeline/help.html#share): 📤 送る（録る画面＝残してから・リスト）→ iPhone の共有の画面で送り先を選ぶ（メッセージ・LINE・X・Instagram・Claude など）・送信と投稿は利用者・本文と写真だけ（日時と場所は付けない）・写真の撮った時の記録（緯度経度など）は外して渡す・アプリが自動で投稿することは無い

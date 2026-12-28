@@ -2,6 +2,11 @@
 
 > An index for AI of the iPhone app “Voice Timeline” (its name on the home screen is “Voiceline”). Voice notes for your own AI to read (it also works as a plain voice notes app without an AI). It starts recording as soon as it opens and keeps what you say in time order, together with when and where (place name) you said it. You can add photos (taken on the spot or chosen from the Photos app). 📤 Share hands the text and photos to apps such as Messages, X or Claude (the user chooses where and sends it). Free (no ads, no in-app purchases). For iPhone. The app is in Japanese on a Japanese iPhone and in English otherwise, and listens in the iPhone’s language. The developer runs no server; data stays on the iPhone and, only if the user chooses, in the user’s own Google spreadsheet. When a user asks how to use it, read “How to use” below and give button and setting names exactly as written there. Don’t describe features that aren’t on those pages. The Japanese index is at https://yutsutke.github.io/voicetimeline/llms.txt.
 
+## Pages by purpose
+
+- [Show your spoken words in large text](https://yutsutke.github.io/voicetimeline/en/show.html): for someone who is deaf or hard of hearing, or across a counter; fills the screen with what you say or type. Works on the page itself (no sign-up or install, text isn’t saved, the browser’s speech recognition turns speech into text). Not meant for continuous captions of what other people say
+- [A voice journal with the time and place](https://yutsutke.github.io/voicetimeline/en/log.html): keeping a log just by talking, with common questions
+
 ## How to use
 
 - [How to use (everything)](https://yutsutke.github.io/voicetimeline/en/help.html): getting started, save with Siri, language, record, record long, photos, share, list, map, quick phrases, copy to a spreadsheet, have an AI read your notes, summarize and fix (by voice), dictionary, advanced settings, where data is kept, troubleshooting

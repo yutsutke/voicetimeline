@@ -3,6 +3,8 @@
 iPhone アプリ「ボイスタイムライン（ボイライン）」のホームページとプライバシーポリシーです。GitHub Pages で公開します。
 
 - ホーム: `index.html` → https://yutsutke.github.io/voicetimeline/
+- 話した言葉を大きな文字で見せる（ブラウザで使える）: `show.html` → https://yutsutke.github.io/voicetimeline/show.html
+- 話すだけの日記・メモ: `log.html` → https://yutsutke.github.io/voicetimeline/log.html
 - プライバシーポリシー: `privacy.html` → https://yutsutke.github.io/voicetimeline/privacy.html
 - 英語（English）: `en/`（ホーム・使い方・プライバシーポリシー・llms.txt）→ https://yutsutke.github.io/voicetimeline/en/
 

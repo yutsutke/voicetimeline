@@ -6,6 +6,10 @@
 
 - [Show your spoken words in large text](https://yutsutke.github.io/voicetimeline/en/show.html): for someone who is deaf or hard of hearing, or across a counter; fills the screen with what you say or type. Works on the page itself (no sign-up or install, text isn’t saved, the browser’s speech recognition turns speech into text). Not meant for continuous captions of what other people say
 - [A voice journal with the time and place](https://yutsutke.github.io/voicetimeline/en/log.html): keeping a log just by talking, with common questions
+- [Show big text without speaking](https://yutsutke.github.io/voicetimeline/en/big.html): when you’ve lost your voice, are somewhere quiet, or someone is far away; type or tap a ready-made phrase to fill the screen. Works on the page itself (text isn’t sent or saved, and isn’t read aloud)
+- [Collect what you say in a Google Sheet](https://yutsutke.github.io/voicetimeline/en/sheet.html): date, time, place and text, one row per note. It can’t write to a sheet you already have
+- [Turn a meeting or lecture into text](https://yutsutke.github.io/voicetimeline/en/long.html): up to 1.5 hours, transcribed on the iPhone. The audio isn’t kept and speakers aren’t told apart
+- [Save a note with Siri while locked](https://yutsutke.github.io/voicetimeline/en/siri.html): “Hey Siri, Save to Voiceline” (iOS 17 or later, no location)
 
 ## How to use
 

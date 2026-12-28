@@ -6,6 +6,10 @@
 
 - [話した言葉を大きな文字で見せる](https://yutsutke.github.io/voicetimeline/show.html): 耳の不自由な方・耳の遠い方・声の届きにくい窓口で、話した言葉や打った文字を画面いっぱいに見せる。このページだけで試せる（登録・インストールなし・文字は保存しない・声を文字にするのはブラウザの音声認識）。相手の話をずっと字幕で読む用途には向かない
 - [話すだけの日記・メモ](https://yutsutke.github.io/voicetimeline/log.html): 話した言葉を、時刻と場所つきで残す使い方と、よくある質問
+- [声を出さずに、文字を大きく見せる](https://yutsutke.github.io/voicetimeline/big.html): 声が出ない時・声を出せない場所・離れた人に。打つか、用意した言葉を押すと画面いっぱいに出る。このページだけで使える（文字は送らない・保存しない・読み上げはしない）
+- [話した言葉を Google スプレッドシートにためる](https://yutsutke.github.io/voicetimeline/sheet.html): 日時・場所・本文が1行ずつ自分の表に入る。すでにある表には書き込めない
+- [会議や講義を長く文字に残す](https://yutsutke.github.io/voicetimeline/long.html): 最長1時間半・端末の中だけで文字にする。音声は残らず、話し手は分かれない
+- [ロックしたまま Siri でメモを残す](https://yutsutke.github.io/voicetimeline/siri.html): 「Hey Siri、ボイラインに残して」（iOS 17 以降・場所は付かない）
 
 ## 使い方
 

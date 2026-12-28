@@ -2,12 +2,20 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://yutsutke.github.io/voicetimeline/</loc></url>
   <url><loc>https://yutsutke.github.io/voicetimeline/show.html</loc></url>
+  <url><loc>https://yutsutke.github.io/voicetimeline/big.html</loc></url>
   <url><loc>https://yutsutke.github.io/voicetimeline/log.html</loc></url>
+  <url><loc>https://yutsutke.github.io/voicetimeline/sheet.html</loc></url>
+  <url><loc>https://yutsutke.github.io/voicetimeline/long.html</loc></url>
+  <url><loc>https://yutsutke.github.io/voicetimeline/siri.html</loc></url>
   <url><loc>https://yutsutke.github.io/voicetimeline/help.html</loc></url>
   <url><loc>https://yutsutke.github.io/voicetimeline/privacy.html</loc></url>
   <url><loc>https://yutsutke.github.io/voicetimeline/en/</loc></url>
   <url><loc>https://yutsutke.github.io/voicetimeline/en/show.html</loc></url>
+  <url><loc>https://yutsutke.github.io/voicetimeline/en/big.html</loc></url>
   <url><loc>https://yutsutke.github.io/voicetimeline/en/log.html</loc></url>
+  <url><loc>https://yutsutke.github.io/voicetimeline/en/sheet.html</loc></url>
+  <url><loc>https://yutsutke.github.io/voicetimeline/en/long.html</loc></url>
+  <url><loc>https://yutsutke.github.io/voicetimeline/en/siri.html</loc></url>
   <url><loc>https://yutsutke.github.io/voicetimeline/en/help.html</loc></url>
   <url><loc>https://yutsutke.github.io/voicetimeline/en/privacy.html</loc></url>
 </urlset>

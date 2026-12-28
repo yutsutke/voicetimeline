@@ -1,4 +1,4 @@
-// 「話した言葉を大きな文字で見せる」ページ（show.html・en/show.html）の動き。
+// 「話した言葉を大きな文字で見せる」ページ（show.html・big.html と en/ の同じ2つ）の動き。
 // 声も文字もどこにも送らない・保存しない（声を文字にするのはブラウザの音声認識）。
 (() => {
   const $ = (id) => document.getElementById(id);
@@ -55,6 +55,7 @@
 
   talk.onclick = again.onclick = listen;
   $('show').onclick = () => { if (text.value.trim()) open(); else text.focus(); };
+  for (const b of document.querySelectorAll('[data-say]')) b.onclick = () => { text.value = b.dataset.say; open(); };
   $('close').onclick = close;
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !stage.hidden) close(); });
   window.addEventListener('resize', () => { if (!stage.hidden) fit(); });

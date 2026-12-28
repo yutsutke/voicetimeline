@@ -42,6 +42,8 @@
   textarea { font: inherit; font-size: 18px; width: 100%; min-height: 84px; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; }
   .row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 10px; }
   .row button { flex: 1 1 150px; }
+  .says { display: flex; flex-wrap: wrap; gap: 8px; }
+  .says button { text-align: left; }
   #stage { position: fixed; inset: 0; z-index: 10; background: var(--bg); display: flex; flex-direction: column; padding: max(16px, env(safe-area-inset-top)) 16px max(16px, env(safe-area-inset-bottom)); }
   #stage[hidden] { display: none; }
   #big { flex: 1; min-height: 0; overflow: auto; font-weight: 700; line-height: 1.3; white-space: pre-wrap; overflow-wrap: anywhere; }
@@ -94,6 +96,15 @@
   <h2>向いていないこと</h2>
   <p>このページとアプリは、<strong>自分の言葉を相手に見せる</strong>ためのものです。相手の話をずっと字幕のように読みたい時や、大勢の会議には、UDトークや Android の「音声文字変換」のような専用のアプリの方が向いています。聞き取りはまちがうことがあるので、薬・金額・住所などの大事なことは、見せる前に文字を確かめてください。</p>
 
+  <h2>ほかの使い方</h2>
+  <ul>
+    <li><a href="big.html">声を出さずに、文字を大きく見せる</a></li>
+    <li><a href="log.html">話すだけの日記・メモ</a></li>
+    <li><a href="sheet.html">話した言葉を Google スプレッドシートにためる</a></li>
+    <li><a href="long.html">会議や講義を、長く文字に残す</a></li>
+    <li><a href="siri.html">ロックしたまま Siri でメモを残す</a></li>
+  </ul>
+
   <footer>
     <a href="./">ボイスタイムライン</a> ・ <a href="help.html">使い方</a> ・ <a href="privacy.html">プライバシーポリシー</a> ・ <a href="mailto:anohiapp@gmail.com">お問い合わせ</a><br>
     © 2026 ボイスタイムライン 運営
@@ -107,5 +118,6 @@
   </div>
 </div>
 <script src="show.js"></script>
+<script src="link.js"></script>
 </body>
 </html>

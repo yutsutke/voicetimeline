@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>声を出さずに、文字を大きく見せる（無料・登録なし）｜ボイスタイムライン</title>
+<meta name="description" content="声が出ない時、声を出せない場所、離れた人に。文字を打つか、よく使う言葉を選ぶと、スマホの画面いっぱいに大きく出ます。登録なし・無料、ブラウザですぐ使えます。">
+<link rel="canonical" href="https://yutsutke.github.io/voicetimeline/big.html">
+<link rel="alternate" hreflang="ja" href="https://yutsutke.github.io/voicetimeline/big.html">
+<link rel="alternate" hreflang="en" href="https://yutsutke.github.io/voicetimeline/en/big.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="声を出さずに、文字を大きく見せる（無料・登録なし）｜ボイスタイムライン">
+<meta property="og:description" content="声が出ない時、声を出せない場所、離れた人に。文字を打つか、よく使う言葉を選ぶと、スマホの画面いっぱいに大きく出ます。登録なし・無料、ブラウザですぐ使えます。">
+<meta property="og:url" content="https://yutsutke.github.io/voicetimeline/big.html">
+<meta property="og:image" content="https://yutsutke.github.io/voicetimeline/og-ja.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6841757828">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "ボイスタイムライン", "operatingSystem": "iOS 15.0 or later", "applicationCategory": "UtilitiesApplication", "url": "https://yutsutke.github.io/voicetimeline/big.html", "installUrl": "https://apps.apple.com/jp/app/id6841757828", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}, "description": "声が出ない時、声を出せない場所、離れた人に。文字を打つか、よく使う言葉を選ぶと、スマホの画面いっぱいに大きく出ます。登録なし・無料、ブラウザですぐ使えます。"}</script>
+<style>
+  :root { --bg: #fbfaf7; --surface: #ffffff; --ink: #1d1c1a; --sub: #6b675f; --line: #e4e0d8; --accent: #2f6f62; --on: #ffffff; --rec: #c8372d; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #151514; --surface: #1f1e1c; --ink: #ecebe7; --sub: #a29e95; --line: #34322e; --accent: #5fb3a1; --on: #10201c; }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--ink); }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", system-ui, sans-serif; line-height: 1.8; padding: 24px 16px 64px; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 26px; line-height: 1.4; margin: 8px 0; }
+  h2 { font-size: 19px; margin: 36px 0 8px; }
+  h3 { font-size: 16px; margin: 18px 0 4px; }
+  p, li { overflow-wrap: anywhere; }
+  .sub { color: var(--sub); font-size: 14px; }
+  a { color: var(--accent); }
+  ul, ol { padding-left: 1.4em; }
+  .box { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; margin: 14px 0; }
+  .get { display: inline-block; background: var(--accent); color: var(--on); text-decoration: none; font-weight: 600; border-radius: 12px; padding: 10px 18px; margin: 6px 0; }
+  footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--sub); font-size: 14px; }
+  button { font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; min-height: 48px; cursor: pointer; }
+  button.main { background: var(--accent); border-color: var(--accent); color: var(--on); font-weight: 600; }
+  button.rec { background: var(--rec); border-color: var(--rec); color: #fff; }
+  button:disabled { opacity: .5; cursor: default; }
+  textarea { font: inherit; font-size: 18px; width: 100%; min-height: 84px; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; }
+  .row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 10px; }
+  .row button { flex: 1 1 150px; }
+  .says { display: flex; flex-wrap: wrap; gap: 8px; }
+  .says button { text-align: left; }
+  #stage { position: fixed; inset: 0; z-index: 10; background: var(--bg); display: flex; flex-direction: column; padding: max(16px, env(safe-area-inset-top)) 16px max(16px, env(safe-area-inset-bottom)); }
+  #stage[hidden] { display: none; }
+  #big { flex: 1; min-height: 0; overflow: auto; font-weight: 700; line-height: 1.3; white-space: pre-wrap; overflow-wrap: anywhere; }
+  #big.wait { color: var(--sub); }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="./">ボイスタイムライン</a> ・ <a href="help.html">使い方</a> ・ <a href="en/big.html" hreflang="en" lang="en">English</a></p>
+  <h1>声を出さずに、文字を大きく見せる</h1>
+  <p>のどを痛めて声が出ない時、声を出せない場所、離れた人に伝えたい時に。言葉を選ぶか打って、スマホの画面を相手に見せてください。</p>
+
+  <div class="box" id="tool" data-lang="ja-JP"
+    data-stop="⏹ 話し終わる" data-talk="🎤 話す"
+    data-nosupport="" data-denied="マイクが許可されていません。文字を打って見せられます。"
+    data-silent="声が聞き取れませんでした。" data-network="聞き取りのための通信ができませんでした。" data-failed="聞き取れませんでした。">
+    <label for="text"><strong>打って見せる</strong></label>
+    <textarea id="text" placeholder="ここに打ってください"></textarea>
+    <div class="row">
+      <button type="button" id="show" class="main">🔎 大きく見せる</button>
+      <button type="button" id="talk">🎤 話す</button>
+    </div>
+    <p class="sub" id="note" role="status"></p>
+    <p><strong>押すだけで見せる</strong></p>
+    <div class="says">
+      <button type="button" data-say="声が出ません。文字でお話しします。">声が出ません。文字でお話しします。</button>
+      <button type="button" data-say="耳が聞こえません。文字で教えてください。">耳が聞こえません。文字で教えてください。</button>
+      <button type="button" data-say="もう一度、お願いします。">もう一度、お願いします。</button>
+      <button type="button" data-say="少し待ってください。">少し待ってください。</button>
+      <button type="button" data-say="はい">はい</button>
+      <button type="button" data-say="いいえ">いいえ</button>
+      <button type="button" data-say="ありがとうございます。">ありがとうございます。</button>
+    </div>
+    <p class="sub">打った文字は、どこにも送らず、保存もしません（閉じると消えます）。「🎤 話す」を押した時だけマイクを使い、声はブラウザの音声認識が文字にします（ブラウザによっては Apple や Google のサーバーで処理されます）。</p>
+  </div>
+
+  <h2>こんな時に</h2>
+  <ul>
+    <li>かぜや手術の後で、声が出ない</li>
+    <li>静かにしなければいけない場所で、隣の人に伝えたい</li>
+    <li>窓口やレジで、名前や注文を確かに伝えたい</li>
+    <li>待ち合わせや送り迎えで、離れた人に見せたい</li>
+  </ul>
+
+  <h2>話せる時は、もっと速く</h2>
+  <p>声が出せる時は、話した言葉がそのまま大きな文字になります。くわしくは<a href="show.html">話した言葉を大きな文字で見せる</a>へ。よく使うなら、開いたらすぐ聞き始める iPhone アプリ「ボイスタイムライン」があります。</p>
+  <p><a class="get" href="https://apps.apple.com/jp/app/id6841757828" rel="noopener">App Store で入手（無料）</a></p>
+  <p class="sub">iPhone 用。広告もアプリ内課金も、アカウント登録もありません。</p>
+
+  <h2>向いていないこと</h2>
+  <p>このページは、打った文字を読み上げません。声の代わりに読み上げてほしい時は、読み上げのできる会話用のアプリが向いています。急病や事故の時は、文字を見せるだけでなく、周りの人に 119 番を頼んでください。</p>
+
+  <h2>ほかの使い方</h2>
+  <ul>
+    <li><a href="show.html">話した言葉を大きな文字で見せる</a></li>
+    <li><a href="log.html">話すだけの日記・メモ</a></li>
+    <li><a href="sheet.html">話した言葉を Google スプレッドシートにためる</a></li>
+    <li><a href="long.html">会議や講義を、長く文字に残す</a></li>
+    <li><a href="siri.html">ロックしたまま Siri でメモを残す</a></li>
+  </ul>
+
+  <footer>
+    <a href="./">ボイスタイムライン</a> ・ <a href="help.html">使い方</a> ・ <a href="privacy.html">プライバシーポリシー</a> ・ <a href="mailto:anohiapp@gmail.com">お問い合わせ</a><br>
+    © 2026 ボイスタイムライン 運営
+  </footer>
+</main>
+<div id="stage" role="dialog" aria-modal="true" hidden data-wait="話してください">
+  <div id="big" aria-live="polite"></div>
+  <div class="row">
+    <button type="button" id="again" class="main">🎤 話す</button>
+    <button type="button" id="close">✕ 閉じる</button>
+  </div>
+</div>
+<script src="show.js"></script>
+<script src="link.js"></script>
+</body>
+</html>

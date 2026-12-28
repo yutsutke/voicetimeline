@@ -3,7 +3,7 @@
 //   紹介の名前は、載せたリンクの ?from=note から（英小文字と数字・8字まで）
 // 数は App Store Connect の「キャンペーン」に出る（App Store の側の集計だけ。ここからは何も送らない）。
 (() => {
-  const PT = ''; // App Store Connect のプロバイダトークン（空の間は何もしない）
+  const PT = '129086201'; // App Store Connect のプロバイダトークン（秘密ではない＝リンクに載る番号。空なら何もしない）
   const m = location.pathname.match(/\/(en\/)?(?:([a-z]+)\.html)?$/);
   if (!PT || !m) return;
   const from = new URLSearchParams(location.search).get('from') || '';

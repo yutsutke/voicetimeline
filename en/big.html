@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Show big text on your phone without speaking (free, no sign-up) | Voice Timeline</title>
+<meta name="description" content="Lost your voice, somewhere quiet, or talking to someone far away? Type a message or tap a ready-made phrase, and it fills your phone screen. Free, no sign-up, works in your browser.">
+<link rel="canonical" href="https://yutsutke.github.io/voicetimeline/en/big.html">
+<link rel="alternate" hreflang="ja" href="https://yutsutke.github.io/voicetimeline/big.html">
+<link rel="alternate" hreflang="en" href="https://yutsutke.github.io/voicetimeline/en/big.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Show big text on your phone without speaking (free, no sign-up) | Voice Timeline">
+<meta property="og:description" content="Lost your voice, somewhere quiet, or talking to someone far away? Type a message or tap a ready-made phrase, and it fills your phone screen. Free, no sign-up, works in your browser.">
+<meta property="og:url" content="https://yutsutke.github.io/voicetimeline/en/big.html">
+<meta property="og:image" content="https://yutsutke.github.io/voicetimeline/og-en.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6841757828">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Voice Timeline", "operatingSystem": "iOS 15.0 or later", "applicationCategory": "UtilitiesApplication", "url": "https://yutsutke.github.io/voicetimeline/en/big.html", "installUrl": "https://apps.apple.com/app/id6841757828", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Lost your voice, somewhere quiet, or talking to someone far away? Type a message or tap a ready-made phrase, and it fills your phone screen. Free, no sign-up, works in your browser."}</script>
+<style>
+  :root { --bg: #fbfaf7; --surface: #ffffff; --ink: #1d1c1a; --sub: #6b675f; --line: #e4e0d8; --accent: #2f6f62; --on: #ffffff; --rec: #c8372d; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #151514; --surface: #1f1e1c; --ink: #ecebe7; --sub: #a29e95; --line: #34322e; --accent: #5fb3a1; --on: #10201c; }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--ink); }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", system-ui, sans-serif; line-height: 1.8; padding: 24px 16px 64px; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 26px; line-height: 1.4; margin: 8px 0; }
+  h2 { font-size: 19px; margin: 36px 0 8px; }
+  h3 { font-size: 16px; margin: 18px 0 4px; }
+  p, li { overflow-wrap: anywhere; }
+  .sub { color: var(--sub); font-size: 14px; }
+  a { color: var(--accent); }
+  ul, ol { padding-left: 1.4em; }
+  .box { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; margin: 14px 0; }
+  .get { display: inline-block; background: var(--accent); color: var(--on); text-decoration: none; font-weight: 600; border-radius: 12px; padding: 10px 18px; margin: 6px 0; }
+  footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--sub); font-size: 14px; }
+  button { font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; min-height: 48px; cursor: pointer; }
+  button.main { background: var(--accent); border-color: var(--accent); color: var(--on); font-weight: 600; }
+  button.rec { background: var(--rec); border-color: var(--rec); color: #fff; }
+  button:disabled { opacity: .5; cursor: default; }
+  textarea { font: inherit; font-size: 18px; width: 100%; min-height: 84px; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; }
+  .row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 10px; }
+  .row button { flex: 1 1 150px; }
+  .says { display: flex; flex-wrap: wrap; gap: 8px; }
+  .says button { text-align: left; }
+  #stage { position: fixed; inset: 0; z-index: 10; background: var(--bg); display: flex; flex-direction: column; padding: max(16px, env(safe-area-inset-top)) 16px max(16px, env(safe-area-inset-bottom)); }
+  #stage[hidden] { display: none; }
+  #big { flex: 1; min-height: 0; overflow: auto; font-weight: 700; line-height: 1.3; white-space: pre-wrap; overflow-wrap: anywhere; }
+  #big.wait { color: var(--sub); }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="./">Voice Timeline</a> · <a href="help.html">How to use</a> · <a href="../big.html" hreflang="ja" lang="ja">日本語</a></p>
+  <h1>Show big text without speaking</h1>
+  <p>For when you’ve lost your voice, when you can’t talk where you are, or when someone is too far away to hear. Pick a phrase or type your own, then turn your phone around.</p>
+
+  <div class="box" id="tool" data-lang=""
+    data-stop="⏹ Finish" data-talk="🎤 Speak"
+    data-nosupport="" data-denied="The microphone isn’t allowed. You can still type and show your words."
+    data-silent="Nothing was heard." data-network="The browser couldn’t connect to its speech service." data-failed="That didn’t work.">
+    <label for="text"><strong>Type and show</strong></label>
+    <textarea id="text" placeholder="Type here"></textarea>
+    <div class="row">
+      <button type="button" id="show" class="main">🔎 Show large</button>
+      <button type="button" id="talk">🎤 Speak</button>
+    </div>
+    <p class="sub" id="note" role="status"></p>
+    <p><strong>Tap to show</strong></p>
+    <div class="says">
+      <button type="button" data-say="I’ve lost my voice. I’ll type instead.">I’ve lost my voice. I’ll type instead.</button>
+      <button type="button" data-say="I can’t hear. Please write it down.">I can’t hear. Please write it down.</button>
+      <button type="button" data-say="Could you say that again?">Could you say that again?</button>
+      <button type="button" data-say="One moment, please.">One moment, please.</button>
+      <button type="button" data-say="Yes">Yes</button>
+      <button type="button" data-say="No">No</button>
+      <button type="button" data-say="Thank you.">Thank you.</button>
+    </div>
+    <p class="sub">What you type isn’t sent anywhere or saved (it’s gone when you close the page). The microphone is used only when you tap “🎤 Speak”; your browser turns speech into text, and some browsers process the audio on Apple’s or Google’s servers.</p>
+  </div>
+
+  <h2>When it helps</h2>
+  <ul>
+    <li>You have no voice after a cold or surgery</li>
+    <li>You need to tell the person next to you something in a quiet place</li>
+    <li>You want to get a name or an order across at a counter</li>
+    <li>You’re meeting someone and want them to see you from a distance</li>
+  </ul>
+
+  <h2>Faster when you can talk</h2>
+  <p>When you can speak, your words can turn into large text as you say them. See <a href="show.html">Show your spoken words in large text</a>. If you use it often, the iPhone app “Voice Timeline” starts listening as soon as you open it.</p>
+  <p><a class="get" href="https://apps.apple.com/app/id6841757828" rel="noopener">Get it on the App Store (free)</a></p>
+  <p class="sub">For iPhone. No ads, no in-app purchases, no account.</p>
+
+  <h2>What it isn’t for</h2>
+  <p>This page doesn’t read your text aloud. If you want a voice to speak for you, a text-to-speech app is a better fit. In an emergency, don’t rely on showing text: ask someone nearby to call for help.</p>
+
+  <h2>Other ways to use it</h2>
+  <ul>
+    <li><a href="show.html">Show your spoken words in large text</a></li>
+    <li><a href="log.html">A voice journal with the time and place</a></li>
+    <li><a href="sheet.html">Collect what you say in a Google Sheet</a></li>
+    <li><a href="long.html">Turn a meeting or lecture into text</a></li>
+    <li><a href="siri.html">Save a note with Siri while locked</a></li>
+  </ul>
+
+  <footer>
+    <a href="./">Voice Timeline</a> · <a href="help.html">How to use</a> · <a href="privacy.html">Privacy Policy</a> · <a href="mailto:anohiapp@gmail.com">Contact</a><br>
+    © 2026 Voice Timeline
+  </footer>
+</main>
+<div id="stage" role="dialog" aria-modal="true" hidden data-wait="Please speak">
+  <div id="big" aria-live="polite"></div>
+  <div class="row">
+    <button type="button" id="again" class="main">🎤 Speak</button>
+    <button type="button" id="close">✕ Close</button>
+  </div>
+</div>
+<script src="../show.js"></script>
+<script src="../link.js"></script>
+</body>
+</html>
